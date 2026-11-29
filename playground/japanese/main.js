@@ -1,5 +1,5 @@
 import {cloud} from './cloud.js';
-import {mountBook} from './study.js';
+import {mountBook} from './study.js?v=word-study';
 
 const dialog=document.createElement('dialog');
 dialog.className='account-dialog';

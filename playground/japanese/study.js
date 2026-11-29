@@ -3,6 +3,7 @@ import {grades, nextReview, shuffled, studyDate, waitLabel} from './schedule.js'
 
 export function mountBook(book, signal) {
   const grammar = book.kind === 'Grammar';
+  const lessons = grammar ? book.lessons : [];
   const level = 'N' + book.level;
   const kind = grammar ? '语法' : '词汇';
   const unitWord = grammar ? '条' : '个';
@@ -14,7 +15,18 @@ export function mountBook(book, signal) {
   const on=(target,event,callback)=>target.addEventListener(event,callback,{signal});
   let noticeTimer, orderDate, orderedIds;
   const filters = {q:'', tag:'', status:'all', page:0};
-  let state=cloud.get(key);
+  function readState() {
+    const saved = cloud.get(key);
+    const session = saved.session;
+    // Older vocabulary lessons used the same word IDs and ratings as regular cards.
+    if (!grammar && session && session.unit >= 0) {
+      session.title = '词汇练习';
+      session.unit = -1;
+      session.quiz = null;
+    }
+    return saved;
+  }
+  let state=readState();
   function order() {
     if (grammar) return book.order;
     const date=studyDate();
@@ -84,26 +96,35 @@ export function mountBook(book, signal) {
       '<div class="fine">'+H(e.tags.map(tagName).join(' · '))+'</div>'+form+examples(e)+
       (supplementary?'<details class="more" '+(details&&e.n?'open':'')+'><summary>用法与备注</summary>'+supplementary+'</details>':'');
   }
-  function nextUnit(){return book.lessons.findIndex(c=>c.items.some(i=>!record(i).seen));}
+  function nextUnit(){return lessons.findIndex(c=>c.items.some(i=>!record(i).seen));}
   function incomingIds(){return order().filter(id=>!record(id).seen).slice(0,5);}
+  function homePreview(lesson, ids) {
+    if (grammar) {
+      const example = (items.get(ids[0]) || book.items[0]).e[0];
+      return '<span class="mini">用一句日语</span><div class="jp" lang="ja">'+ruby(lesson ? lesson.line : example[0])+'</div><p class="translation">'+H(lesson ? lesson.translation : example[1])+'</p>';
+    }
+    const words = ids.length ? ids : order().slice(0,5);
+    const label = ids.length ? '本组单词' : '本册单词';
+    return '<span class="mini">'+label+'</span><ul class="word-preview" lang="ja">'+
+      words.map(id=>'<li>'+jpterm(items.get(id))+'</li>').join('')+'</ul>';
+  }
   function home(){
     const c=counts(),u=nextUnit(),session=state.session,active=session&&session.answers.length<session.ids.length;
-    const preview=active?(session.unit>=0?book.lessons[session.unit]:null):(grammar&&u>=0?book.lessons[u]:null);
-    const name=active?session.title:(preview?preview.title:(incomingIds().length?(grammar?'继续本册学习':'今天的随机新词'):'本册已全部练过'));
-    const aim=active?'从上次停下的那一项继续。':(preview?preview.aim:(incomingIds().length?(grammar?'每次学一组新内容，最多五项。':'每组最多五个新词，按北京时间每天换序。'):'从到期项目开始，或用反向卡再试一次。'));
-    const ex=active?items.get(session.ids[session.answers.length]):(incomingIds().length?items.get(incomingIds()[0]):book.items[0]);
-    const specimen=preview?preview.line:ex.e[0][0],trans=preview?preview.translation:ex.e[0][1];
-    const n=preview?preview.items.length:incomingIds().length;
+    const fresh=incomingIds(),preview=lessons[active?session.unit:u];
+    const name=active?session.title:(preview?preview.title:(fresh.length?(grammar?'继续本册学习':'今天的随机新词'):'本册已全部练过'));
+    const aim=active?'从上次停下的那一项继续。':(preview?preview.aim:(fresh.length?(grammar?'每次学一组新内容，最多五项。':'每组最多五个新词，按北京时间每天换序。'):'从到期项目开始，或用反向卡再试一次。'));
+    const sample=homePreview(preview,active?session.ids.slice(session.answers.length):fresh);
+    const n=preview?preview.items.length:fresh.length;
     const action=active?'resume':preview?'unit':n?'new':'viewReview';
-    const btn=active?'继续学习':preview||n?'开始学这 '+n+' 项':'打开复习本';
-    const groupsHtml=book.lessons.map((unit,i)=>{
+    const btn=active?(grammar?'继续学习':'继续背词'):n?'开始学这 '+n+(grammar?' 项':' 个词'):'打开复习本';
+    const groupsHtml=lessons.map((unit,i)=>{
       const done=unit.items.filter(id=>record(id).seen).length;
       return '<button type="button" class="unit" data-action="unit" data-num="'+i+'"><span class="mini">'+(done?done+' / 5 已练':'5 项 · 情境练习')+'</span><strong class="ctitle">'+H(unit.title)+'</strong><span class="fine">'+H(unit.aim)+'</span><span class="corner" aria-hidden="true">↗</span></button>';
     }).join('');
-    return '<section class="hero"><div class="heroleft"><div class="kicker">'+level+' '+kind+' · '+(active?'上次学到':preview?'情境入门':'整册练习')+'</div><h1>'+H(name)+'</h1><p class="sub">'+H(aim)+'</p><div class="actions">'+button(btn+' <span aria-hidden="true">→</span>',action,'primary','data-num="'+u+'"')+button('查阅全册','viewBrowse','alt')+'</div></div><div class="spec"><span class="mini">用一句日语</span><div class="jp" lang="ja">'+ruby(specimen)+'</div><p class="translation">'+H(trans)+'</p></div></section>'+
+    return '<section class="hero"><div class="heroleft"><div class="kicker">'+level+' '+kind+' · '+(active?'上次学到':preview?'情境入门':'整册练习')+'</div><h1>'+H(name)+'</h1><p class="sub">'+H(aim)+'</p><div class="actions">'+button(btn+' <span aria-hidden="true">→</span>',action,'primary','data-num="'+u+'"')+button(grammar?'查阅全册':'查看词表','viewBrowse','alt')+'</div></div><div class="spec">'+sample+'</div></section>'+
       '<div class="stats"><button class="metric" data-action="status" data-value="seen"><strong>'+fmt(c.seen)+' <small>/ '+fmt(items.size)+'</small></strong><small>本册已练</small>'+progress(c.seen,items.size)+'</button><button class="metric" data-action="viewReview"><strong>'+fmt(c.d)+'</strong><small>到期复习</small></button><button class="metric" data-action="status" data-value="star"><strong>'+fmt(c.star)+'</strong><small>我的收藏</small></button></div>'+
-      '<div class="linehead"><h2>情境小课</h2><small>用学过的内容开口</small></div><div class="units">'+groupsHtml+'</div>'+
-      '<button class="catalog" data-action="new" '+(!incomingIds().length?'disabled':'')+'><span>'+(grammar?'按进度学新语法':'随机学新词')+' <span aria-hidden="true">→</span></span><small>剩余 '+fmt(items.size-c.seen)+' 项</small></button>';
+      (groupsHtml?'<div class="linehead"><h2>情境小课</h2><small>用学过的内容开口</small></div><div class="units">'+groupsHtml+'</div>':'')+
+      (grammar||(active&&fresh.length)?'<button class="catalog" data-action="new" '+(!fresh.length?'disabled':'')+'><span>'+(grammar?'按进度学新语法':'随机学新词')+' <span aria-hidden="true">→</span></span><small>剩余 '+fmt(items.size-c.seen)+(grammar?' 项':' 个词')+'</small></button>':'');
   }
   function start(ids,title,unit=-1){
     ids=[...new Set(ids)].filter(x=>items.has(x)).slice(0,5);
@@ -152,17 +173,20 @@ export function mountBook(book, signal) {
   }
   function practiceText(ids,unit){
     const goal=unit?unit.scene:'Make up one short situation that suits the terms where possible.';
-    const vocabulary=ids.map(id=>{const e=items.get(id);return e.w+(grammar?' ('+e.m+')':' ['+e.r+']');}).join(', ');
-    return 'I am studying '+level+' Japanese. '+goal+' Today’s '+(grammar?'patterns':'words')+' are '+vocabulary+'. Use two or three of them naturally. Ask me one short question in Japanese and wait for my reply. '+(book.level>=4?'Keep the Japanese very simple. Add a short reading or an easy English hint if I need it. ':'Use natural Japanese at this level, including the right level of formality. ')+'After each reply, briefly correct one important point in simple English and let me try again. Start with your first line.';
+    const patterns=ids.map(id=>{const e=items.get(id);return e.w+' ('+e.m+')';}).join(', ');
+    return 'I am studying '+level+' Japanese. '+goal+' Today’s patterns are '+patterns+'. Use two or three of them naturally. Ask me one short question in Japanese and wait for my reply. '+(book.level>=4?'Keep the Japanese very simple. Add a short reading or an easy English hint if I need it. ':'Use natural Japanese at this level, including the right level of formality. ')+'After each reply, briefly correct one important point in simple English and let me try again. Start with your first line.';
   }
   function promptbox(ids,unit){
     return '<details class="legacy"><summary>用这 '+ids.length+' 项和我练对话</summary><div class="legacybody"><p class="smallnote">复制到项目对话里即可开始。也可以先自己说一句，再让我纠正。</p><textarea id="practiceText" class="prompttext" aria-label="对话练习提示" readonly>'+H(practiceText(ids,unit))+'</textarea><div class="actions">'+button('复制对话提示','copy','smallbtn')+'</div></div></details>';
   }
+  function studiedTerms(ids) {
+    return '<p class="fine" lang="ja">'+ids.map(id=>H(items.get(id).w)).join('　·　')+'</p>';
+  }
   function finish(s){
-    const unit=book.lessons[s.unit],bad=s.ids.filter((_,i)=>s.answers[i]==='again'),good=s.ids.length-bad.length;
+    const unit=lessons[s.unit],bad=s.ids.filter((_,i)=>s.answers[i]==='again'),good=s.ids.length-bad.length;
     return '<div class="study">'+title(level+' '+kind,'这一组练完了',s.title)+'<div class="finish"><div class="linehead"><h2>回想成功 '+good+' / '+s.ids.length+' 项</h2><small>'+(bad.length?bad.length+' 项待巩固':'已安排下次复习')+'</small></div>'+progress(good,s.ids.length)+
-      '<p class="fine">'+s.ids.map(id=>H(items.get(id).w)).join('　·　')+'</p></div>'+(unit?finishedQuiz(s,unit):'')+promptbox(s.ids,unit)+
-      '<div class="actions">'+(bad.length?button('重练这 '+bad.length+' 项','retry','primary'):'')+(incomingIds().length?button('继续学新内容','new',bad.length?'alt':'primary'):'')+button('回到首页','viewHome','alt')+'</div></div>';
+      studiedTerms(s.ids)+'</div>'+(unit?finishedQuiz(s,unit):'')+(grammar?promptbox(s.ids,unit):'')+
+      '<div class="actions">'+(bad.length?button('重练这 '+bad.length+' 项','retry','primary'):'')+(incomingIds().length?button(grammar?'继续学新内容':'继续背新词','new',bad.length?'alt':'primary'):'')+button('回到首页','viewHome','alt')+'</div></div>';
   }
   function filtered(){
     const q=norm(filters.q.trim()),label=filters.tag,latin=q&&/^[a-zA-Zāīūēō'’\s-]+$/i.test(q);
@@ -198,8 +222,10 @@ export function mountBook(book, signal) {
       '<section class="paper"><div class="reviewtitle"><div><div class="mini">现在可练</div><h2>到期复习 · '+fmt(c.d)+' 项</h2></div>'+
       button('开始复习','due','primary',ds.length?'':'disabled')+'</div><p class="smallnote">'+H(preview||timing)+'</p></section>'+
       '<div class="guidegrid"><section class="guidebox"><h2>待巩固 · '+fmt(c.weak)+'</h2><p class="smallnote">上一次选了「忘了」或「吃力」的项目。</p>'+button('重练待巩固项','weak','smallbtn',c.weak?'':'disabled')+'</section>'+
-      '<section class="guidebox"><h2>收藏 · '+fmt(c.star)+'</h2><p class="smallnote">保留想再看或想拿来造句的内容。</p>'+button('练收藏','starSet','smallbtn',c.star?'':'disabled')+' '+button('查看列表','status','smallbtn','data-value="star"')+'</section></div>'+
-      (state.session&&state.session.answers.length===state.session.ids.length?'<div class="linehead" style="margin-top:20px"><h2>上次练习</h2></div>'+promptbox(state.session.ids,book.lessons[state.session.unit]):'');
+      '<section class="guidebox"><h2>收藏 · '+fmt(c.star)+'</h2><p class="smallnote">'+(grammar?'保留想再看或想拿来造句的内容。':'在词卡上点星标，就能在这里复习这个词。')+'</p>'+button('练收藏','starSet','smallbtn',c.star?'':'disabled')+' '+button('查看列表','status','smallbtn','data-value="star"')+'</section></div>'+
+      (state.session&&state.session.answers.length===state.session.ids.length?
+        (grammar?'<div class="linehead" style="margin-top:20px"><h2>上次练习</h2></div>'+promptbox(state.session.ids,lessons[state.session.unit]):
+          '<section class="paper"><h2>上次练过的词</h2>'+studiedTerms(state.session.ids)+'</section>'):'');
   }
   const kanaRows=['あいうえお アイウエオ','かきくけこ カキクケコ','さしすせそ サシスセソ','たちつてと タチツテト','なにぬねの ナニヌネノ','はひふへほ ハヒフヘホ','まみむめも マミムメモ','や・ゆ・よ ヤ・ユ・ヨ','らりるれろ ラリルレロ','わ・・・を ワ・・・ヲ','ん・・・・ ン・・・・'];
   function kanaChart(){
@@ -212,7 +238,7 @@ export function mountBook(book, signal) {
     return '<details class="legacy"><summary>怎样读接续公式</summary><div class="legacybody"><table class="keytable"><tbody>'+rows.map(x=>'<tr><th>'+H(x[0])+'</th><td>'+H(x[1])+'</td><td lang="ja">'+H(x[2])+'</td></tr>').join('')+'</tbody></table></div></details>';
   }
   function guide(){
-    const sample=grammar?'先读接续，再把例句里的名词或动词换成自己的说法。':'先回想读音和英文词义，再用这个词说一句自己的日语。';
+    const sample=grammar?'先读接续，再把例句里的名词或动词换成自己的说法。':'先回想单词的读音和词义，再翻面核对、查看例句。';
     const snapshot='https://github.com/evanclan/OpenJLPT/tree/0d1d3410bec90bd4098a7c72de820543cb4f707c';
     const ext=(url,text)=>'<a href="'+H(url)+'" target="_blank" rel="noopener">'+H(text)+' ↗</a>';
     return title(level+' '+kind,'速查与设置',sample)+
@@ -262,8 +288,8 @@ export function mountBook(book, signal) {
   const actions={
     viewHome:()=>show('home'),viewReview:()=>show('review'),viewBrowse:()=>setStatus('all'),status:b=>setStatus(b.dataset.value),
     resume:()=>show('card'),
-    unit:b=>{const i=Number(b.dataset.num),u=book.lessons[i];if(u)start(grammar?u.items:shuffled(u.items,key+u.title,studyDate()),u.title,i);},
-    new:()=>{const ids=incomingIds(),u=nextUnit();if(grammar&&u>=0&&ids.length===5&&book.lessons[u].items.join('|')===ids.join('|'))start(ids,book.lessons[u].title,u);else start(ids,grammar?'本册新语法':'随机新词');},
+    unit:b=>{const i=Number(b.dataset.num),u=lessons[i];if(u)start(u.items,u.title,i);},
+    new:()=>{const ids=incomingIds(),i=nextUnit(),u=lessons[i];if(u&&ids.length===5&&u.items.join('|')===ids.join('|'))start(ids,u.title,i);else start(ids,grammar?'本册新语法':'随机新词');},
     single:b=>start([b.dataset.id],'单项练习'),
     filtered:()=>{const results=filtered().slice(filters.page*pageSize);start(results.slice(0,5).map(e=>e.id),'当前查阅结果');},
     due:()=>start(dueIds().slice(0,5),'到期复习'),
@@ -274,7 +300,7 @@ export function mountBook(book, signal) {
     again:()=>rate('again'),hard:()=>rate('hard'),good:()=>rate('good'),easy:()=>rate('easy'),
     reverse:()=>{state.settings.reverse=!state.settings.reverse;state.settingsAt.reverse=Math.max(Date.now(),(state.settingsAt.reverse||0)+1);if(state.session)state.session.show=false;save();render();},
     retry:()=>{const s=state.session;if(s)start(s.ids.filter((_,i)=>s.answers[i]==='again'),'重练本组');},
-    quiz:b=>{const s=state.session,i=Number(b.dataset.num);if(s&&s.quiz===null&&i>=0&&i<3){s.quiz=i;save(true);render();}},
+    quiz:b=>{const s=state.session,i=Number(b.dataset.num);if(s&&lessons[s.unit]&&s.quiz===null&&i>=0&&i<3){s.quiz=i;save(true);render();}},
     copy:copyPrompt,showAccount:()=>one('#cloudButton').click(),
     filter:b=>{filters.status=b.dataset.value;filters.page=0;one('#filterBtns').innerHTML=statusButtons();listResult();},
     clear:()=>setStatus('all'),
@@ -320,7 +346,7 @@ export function mountBook(book, signal) {
   on(window,'hashchange',()=>{render();window.scrollTo(0,0);app.focus({preventScroll:true});});
   on(cloud.events,'book',event=>{
     if(event.detail!==key)return;
-    const incoming=cloud.get(key);
+    const incoming=readState();
     if(state.session?.show && incoming.session && state.sessionAt===incoming.sessionAt)incoming.session.show=true;
     state=incoming;render();
   });

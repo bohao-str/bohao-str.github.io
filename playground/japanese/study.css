@@ -62,6 +62,19 @@ h2{font-size:1.5rem;font-weight:650}h3{font-size:1.04rem}
 .spec:before{content:"";position:absolute;left:17px;top:0;bottom:0;border-left:1px solid #bc6b545e}
 .spec .mini{font-size:.69rem;color:#486257;letter-spacing:.14em;margin-bottom:18px}.spec .jp{font-size:clamp(1.45rem,3.2vw,2.45rem);line-height:1.95;color:#253f34;letter-spacing:.02em}.spec .translation{margin-top:10px;font-size:.88rem;color:#425445}
 .jp, [lang="ja"]{font-family:var(--jp);font-feature-settings:"palt" 0;line-break:strict}
+.word-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .45rem 1.2rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--tealdark);
+  font-size: clamp(1.05rem, 2vw, 1.5rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
 ruby{ruby-position:over}rt{font-family:var(--sans);font-size:.48em;font-weight:450;letter-spacing:.015em}
 body.no-ruby rt{display:none}
 .stats{margin:15px 0 31px;display:grid;grid-template-columns:1.45fr 1fr 1fr;background:#efeee4;border:1px solid var(--line);border-radius:9px}
