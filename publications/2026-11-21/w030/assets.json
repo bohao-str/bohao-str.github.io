@@ -1,0 +1,37 @@
+{
+  "tag": "bandori-cn-20261121-w030",
+  "files": [
+    {
+      "file": "cn21_tbfloor_11050903143_153966623865_0ab7761d498f.jpg",
+      "bytes": 9117,
+      "sha256": "6eb05ce0a4d0ea1164a8b02cc2b3018a9f7dcb8fdd7eeea8b74231375030dc80",
+      "preview_sha256": "4ca014cbebd2cdcbd1e6032941f89246e7ee4f4a09193d7b895892b9a6d90030",
+      "thumb_sha256": "c9bc8528346a55da43532eb01d49ccd61d56ed414f9cc7b01139ef1f961fe24d",
+      "original_sha256": "6eb05ce0a4d0ea1164a8b02cc2b3018a9f7dcb8fdd7eeea8b74231375030dc80",
+      "width": 320,
+      "height": 230,
+      "preview_bytes": 8344,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-157.zip",
+        "member": "原图/白毛小狗堂堂驾到（对话铺垫） [cn21_tbfloor_11050903143_153966623865_0ab7761d498f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11050903143_153966623865_1d355199893d.jpg",
+      "bytes": 10254,
+      "sha256": "e739717b9535e8052d58edabf1ab6469eeea0b81dcd58b72551eed98e249b3e2",
+      "preview_sha256": "7f6bd5cdc6832e66450a55c522277190327fa57ca49573ba4da9b6ab6edc6192",
+      "thumb_sha256": "9f490bb77c6deda81f26d281d1f151848201065cbc5b627ac03a4ec3154cc423",
+      "original_sha256": "e739717b9535e8052d58edabf1ab6469eeea0b81dcd58b72551eed98e249b3e2",
+      "width": 320,
+      "height": 237,
+      "preview_bytes": 10556,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-157.zip",
+        "member": "原图/我、我？啊？ [cn21_tbfloor_11050903143_153966623865_1d355199893d].jpg"
+      }
+    }
+  ]
+}
