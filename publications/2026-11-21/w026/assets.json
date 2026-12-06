@@ -1,0 +1,85 @@
+{
+  "tag": "bandori-cn-20261121-w026",
+  "files": [
+    {
+      "file": "cn21_tbfloor_11060101273_153977912545_9f84d392de9e.jpg",
+      "bytes": 15465,
+      "sha256": "df431e115d3b2987cac0f2fb04917ccb7cf9d5ce142efdf915933099e4ffe7ee",
+      "preview_sha256": "4e426828f898aa1fefd3b6f497d011616aa37bab958692424328ef3805a0651d",
+      "thumb_sha256": "c69492da942505522844ba6836fbc26360fa3da44f3cb11f4ad1b9706a9ad161",
+      "original_sha256": "df431e115d3b2987cac0f2fb04917ccb7cf9d5ce142efdf915933099e4ffe7ee",
+      "width": 320,
+      "height": 180,
+      "preview_bytes": 15550,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-153.zip",
+        "member": "原图/汐见萤带着淡紫色眼睛看过来，配字「见识一下你的本事」 [cn21_tbfloor_11060101273_153977912545_9f84d392de9e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11053847295_153970379617_4ab98c0718c0.png",
+      "bytes": 83725,
+      "sha256": "71869c875cb6d371ca348ca2618012f83d403678447a3377615ad2d75e82f5ce",
+      "preview_sha256": "a7f509099364348303ce9a9f8ac977ccae4498be7b96d606e04f00f816b50d83",
+      "thumb_sha256": "79ea2a1d161944387c04a444702ba4ef8e8766cc957bccabdc38b77c6aea20f6",
+      "original_sha256": "71869c875cb6d371ca348ca2618012f83d403678447a3377615ad2d75e82f5ce",
+      "width": 320,
+      "height": 360,
+      "preview_bytes": 16116,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-153.zip",
+        "member": "原图/汐见萤双手交握，红着眼圈垂下目光 [cn21_tbfloor_11053847295_153970379617_4ab98c0718c0].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11053847295_153970379617_76a16e6e37a3.png",
+      "bytes": 87056,
+      "sha256": "8ba29af039087f5d2e84b971f4c120862d54c0560cfd0f245eb863e1c45bd3ea",
+      "preview_sha256": "e89e9aef1cc94983377740338b72b9b731971d4897428d58e2c20165ae49bdd7",
+      "thumb_sha256": "26239376d678dd592a6907967133c81282ff58b135aca547e17717207eeb57b5",
+      "original_sha256": "8ba29af039087f5d2e84b971f4c120862d54c0560cfd0f245eb863e1c45bd3ea",
+      "width": 320,
+      "height": 360,
+      "preview_bytes": 17064,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-153.zip",
+        "member": "原图/汐见萤脸颊泛红，抬起湿润的浅紫色眼睛 [cn21_tbfloor_11053847295_153970379617_76a16e6e37a3].png"
+      }
+    },
+    {
+      "file": "cn21_bili_309993225312_1.jpg",
+      "bytes": 306439,
+      "sha256": "f4d02a271922ca2d240fb0f8f030e5065ca0a0d40027f1b85a20f0510ad241aa",
+      "preview_sha256": "04089e13af9283262aaf2de16958b6923457c8962053b56077e3b0371cd44a76",
+      "thumb_sha256": "8f6aea50f9f23ed5f4cf10d03ce42d89be38ac851c3fe6928457d3a2e4b9cb0a",
+      "original_sha256": "f4d02a271922ca2d240fb0f8f030e5065ca0a0d40027f1b85a20f0510ad241aa",
+      "width": 825,
+      "height": 2052,
+      "preview_bytes": 362022,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-153.zip",
+        "member": "原图/妈妈与女儿的关系（1_2） [cn21_bili_309993225312_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_309993225312_2.jpg",
+      "bytes": 1032944,
+      "sha256": "bc8211e91d44f372e82144ec5b9eb6e3c44852c60d3eb6ad12eaabfbdaf64ef8",
+      "preview_sha256": "7c9cb456425df7f4a5f7ad7fe9f4cd2c9dab1a071d796d0f239bd29f7e4347f4",
+      "thumb_sha256": "76fa8fd9d9d59b9ba401812dcee1bd4155b5c06a248db88bf83a7a0d904c4f81",
+      "original_sha256": "bc8211e91d44f372e82144ec5b9eb6e3c44852c60d3eb6ad12eaabfbdaf64ef8",
+      "width": 825,
+      "height": 2052,
+      "preview_bytes": 639834,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-153.zip",
+        "member": "原图/一起出门？绝对不要！（2_2） [cn21_bili_309993225312_2].jpg"
+      }
+    }
+  ]
+}
