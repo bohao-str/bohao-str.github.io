@@ -1,0 +1,21 @@
+{
+  "tag": "bandori-cn-20261121-w028",
+  "files": [
+    {
+      "file": "cn21_bili_317009948529_0.jpg",
+      "bytes": 177520,
+      "sha256": "86de73e4f7844dde2ffea1f100ca1461f09134fd60a0d2ec76b285dd26f57f68",
+      "preview_sha256": "792e7ac0131fa6438d5f7282b2a40c2bc33c3d54746a45d85225a7f1a9d205cd",
+      "thumb_sha256": "760bf0bf1e8f75a96197cf8fd0e2a0088bcbdc69dd968f06b804750cb2761c64",
+      "original_sha256": "86de73e4f7844dde2ffea1f100ca1461f09134fd60a0d2ec76b285dd26f57f68",
+      "width": 1200,
+      "height": 780,
+      "preview_bytes": 39034,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-155.zip",
+        "member": "原图/我毋庸置疑最帅 [cn21_bili_317009948529_0].jpg"
+      }
+    }
+  ]
+}
