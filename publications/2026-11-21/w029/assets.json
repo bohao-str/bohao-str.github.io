@@ -1,0 +1,37 @@
+{
+  "tag": "bandori-cn-20261121-w029",
+  "files": [
+    {
+      "file": "cn21_bili_313613410960_0.jpg",
+      "bytes": 941616,
+      "sha256": "2ca766c0633dc43a71309a568626e6694fe478d943124d684201be0acc2618c1",
+      "preview_sha256": "12727cb39dc8f9a20fc1f96678b6b8d7ba94b1a2a3b23b592ce534858c5b121f",
+      "thumb_sha256": "47f17226e0a2b46005dd91520fec04e35e1a13c0fede068345030a48d200a008",
+      "original_sha256": "2ca766c0633dc43a71309a568626e6694fe478d943124d684201be0acc2618c1",
+      "width": 1200,
+      "height": 900,
+      "preview_bytes": 71228,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-156.zip",
+        "member": "原图/鸡团第九集名场面 [cn21_bili_313613410960_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_313613642624_0.png",
+      "bytes": 2722131,
+      "sha256": "82cef76dd8b203871c45a19df2aa79db0a248e4cdc16b0eafe603a6be2ed01d4",
+      "preview_sha256": "a41f1c55e954e6f98eadd8855f2dce6ce4a50bd4310bee657592106de67b5864",
+      "thumb_sha256": "2ffe532821521ee251c6cd13d0e60c18a6a7abbf06f13a211b48b379116fa251",
+      "original_sha256": "82cef76dd8b203871c45a19df2aa79db0a248e4cdc16b0eafe603a6be2ed01d4",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 81380,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-156.zip",
+        "member": "原图/没有“家人”的生活终究要开始了 [cn21_bili_313613642624_0].png"
+      }
+    }
+  ]
+}
