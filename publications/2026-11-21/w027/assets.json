@@ -1,0 +1,21 @@
+{
+  "tag": "bandori-cn-20261121-w027",
+  "files": [
+    {
+      "file": "cn21_bili_319423107840_0.png",
+      "bytes": 494881,
+      "sha256": "aa23ec6a0a9dd87bae4368b11e8ba8944f5a589b2c4ecb784ec8914ccb184d50",
+      "preview_sha256": "bec642b8376989b3f3376c16dc62ce1ce4ad3672754b50550bb9ae43d36ac2f7",
+      "thumb_sha256": "aa5b9b38500b9698ba5afb442c490566675aa65a7cc6c7a7912c5c1cf0ee9d8f",
+      "original_sha256": "aa23ec6a0a9dd87bae4368b11e8ba8944f5a589b2c4ecb784ec8914ccb184d50",
+      "width": 1080,
+      "height": 904,
+      "preview_bytes": 43126,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-154.zip",
+        "member": "原图/你说这是舞台装置？ [cn21_bili_319423107840_0].png"
+      }
+    }
+  ]
+}
