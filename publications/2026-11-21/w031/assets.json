@@ -1,0 +1,213 @@
+{
+  "tag": "bandori-cn-20261121-w031",
+  "files": [
+    {
+      "file": "cn21_bili_323152398320_0.jpg",
+      "bytes": 517360,
+      "sha256": "90a46d694bfe40ef4fe34d9febe82e6030025f8e9c0c35fcb6e04a62f1146887",
+      "preview_sha256": "9fd0dec375538f10f3b6227f950091955acf7dc7f45c05e00b08aedf8bf97820",
+      "thumb_sha256": "099bdfe6220848f1ab55c898295f0d5e6f3ada329f6e603d40d321147a246b46",
+      "original_sha256": "90a46d694bfe40ef4fe34d9febe82e6030025f8e9c0c35fcb6e04a62f1146887",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 68306,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/若叶睦单手托腮，一脸「让我想想」 [cn21_bili_323152398320_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_323152398320_1.jpg",
+      "bytes": 601732,
+      "sha256": "98e647b47932338f575de99fc046ae15917fec415842b38a0f138c96f8c38613",
+      "preview_sha256": "8c85220a6836caac86735083541c30812efd4f6a7025dcde3647e0f7773994b0",
+      "thumb_sha256": "95be41a5640ad1a1435b3f0415a76988247f80d6f273aaa63475eaa22874fb11",
+      "original_sha256": "98e647b47932338f575de99fc046ae15917fec415842b38a0f138c96f8c38613",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 84366,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/丰川祥子也托起了腮，眉毛压得更低了 [cn21_bili_323152398320_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_297224358209_0.jpg",
+      "bytes": 161105,
+      "sha256": "af77812c9340f41260b2ef7a4d80b85c6eabd4c534600bc75ebc7a3f2c697acf",
+      "preview_sha256": "dc57e0f095f27ef5e74b7fd9cb8a08aac01b686265d5dae0ac7b8d1efe77935d",
+      "thumb_sha256": "57d0a504f26a68fbe53f7acd4d69994abf03eda1134d58fccb47a3eaabbb9e83",
+      "original_sha256": "af77812c9340f41260b2ef7a4d80b85c6eabd4c534600bc75ebc7a3f2c697acf",
+      "width": 1174,
+      "height": 881,
+      "preview_bytes": 76396,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/「是这个枕头吗？」祥子躺在沙发上刷手机 [cn21_bili_297224358209_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_303936631153_0.jpg",
+      "bytes": 858382,
+      "sha256": "47aa99ce06a44c06e96c7b8c01331bd2857003c2b38569a2f56e7ea28786ad76",
+      "preview_sha256": "1e5180223329ff175103b17f328073192f512064db75e1f44b8249bd6ce43221",
+      "thumb_sha256": "3a63a89ab97ccc03f708fc3f045ea7f3c6e609dab2070e53c15d0093e21c558f",
+      "original_sha256": "47aa99ce06a44c06e96c7b8c01331bd2857003c2b38569a2f56e7ea28786ad76",
+      "width": 1200,
+      "height": 900,
+      "preview_bytes": 101390,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/邦邦角色挤进《植物大战僵尸》的草地 [cn21_bili_303936631153_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_313472110096_0.png",
+      "bytes": 115835,
+      "sha256": "2c1747487bb64800278cc18105ef11037e90639bc611130642535517c0689141",
+      "preview_sha256": "c0c86991617d63fffb6e40d8e1d4d06eda3b2b8ea7fdbbd420185f834b1020ea",
+      "thumb_sha256": "3004b2ff30621929a9f84152f053c17cee012bac1a1b1910b8f024010d2e652d",
+      "original_sha256": "2c1747487bb64800278cc18105ef11037e90639bc611130642535517c0689141",
+      "width": 334,
+      "height": 479,
+      "preview_bytes": 15154,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/爱音站上椅子，面无表情地撑住桌沿 [cn21_bili_313472110096_0].png"
+      }
+    },
+    {
+      "file": "cn21_bili_313545662752_0.jpg",
+      "bytes": 240827,
+      "sha256": "71fb11528c99dc39e0bd94bc512350d236eb943c051b17458a1b1a4b2749f03b",
+      "preview_sha256": "dd64f2f10992c63f9855e055bbda454e591abc175e2e78be7ae0199d0308e2af",
+      "thumb_sha256": "24622af209ab0685bdff8cb412ec813d3058ef0e4872d1f74c691d21de7c7592",
+      "original_sha256": "71fb11528c99dc39e0bd94bc512350d236eb943c051b17458a1b1a4b2749f03b",
+      "width": 1200,
+      "height": 906,
+      "preview_bytes": 52192,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/爱音伸手指挥：「全体出动！」 [cn21_bili_313545662752_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_306161351056_0.jpg",
+      "bytes": 1312475,
+      "sha256": "4f1fb6ab9eb451b5a13b4e53916caddf6ed508833201ccb4f019db2d395840cd",
+      "preview_sha256": "79f9437c0190bfa9c8b41aaea9cd8c41f1f960372d2cfd7cfc516aaf75176b83",
+      "thumb_sha256": "79863d463e4477dbb89d37fd7ecb25bbfb019a7afda3c98a43835a28c0948340",
+      "original_sha256": "4f1fb6ab9eb451b5a13b4e53916caddf6ed508833201ccb4f019db2d395840cd",
+      "width": 791,
+      "height": 1000,
+      "preview_bytes": 128508,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/千圣遛着变成小动物的队友，还得腾出嘴来怼薰 [cn21_bili_306161351056_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bilistamp_130857.png",
+      "bytes": 40196,
+      "sha256": "ba11379fcdf6ca12137c504707fc9752fab5309eb88302e9f1d9ead9d611fdd5",
+      "preview_sha256": "96527470ac1fc7b88b9ded6d791e392695a0c578e12952b4163742455b5199ac",
+      "thumb_sha256": "6b0d4eed8c96501d9209f31f63a0b4d1eb0065e9f2ddc7bb57a1d87a2280b84a",
+      "original_sha256": "ba11379fcdf6ca12137c504707fc9752fab5309eb88302e9f1d9ead9d611fdd5",
+      "width": 162,
+      "height": 162,
+      "preview_bytes": 11596,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/花音「气鼓鼓」 [cn21_bilistamp_130857].png"
+      }
+    },
+    {
+      "file": "cn21_bili_321047004864_0.png",
+      "bytes": 430850,
+      "sha256": "16dcffd5ccc5dd7e66845c912a4ae38b1eb71ef446b736955048216aad58cab7",
+      "preview_sha256": "6e356cc6c5f8dbd2e408703e19486ab8c251bfab7ab14c186daa871b0ab11a36",
+      "thumb_sha256": "55b68ca35d3d109425333268c44181a607d20bf81b36a534c73bc4ae62d249c3",
+      "original_sha256": "16dcffd5ccc5dd7e66845c912a4ae38b1eb71ef446b736955048216aad58cab7",
+      "width": 990,
+      "height": 1000,
+      "preview_bytes": 75086,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/茉幌眯着眼一脸为难，头顶冒出大问号 [cn21_bili_321047004864_0].png"
+      }
+    },
+    {
+      "file": "cn21_bili_322117356944_0.png",
+      "bytes": 1022053,
+      "sha256": "1852ae92f35029b2b87b65eafa6e02d8fbf4c2f4ada4cc60af8bb43a7ee0138e",
+      "preview_sha256": "85ca86ef4035e33dbc9db0be5e7e33beb353336d5bde3006e45d75195d485780",
+      "thumb_sha256": "d9bf62c71b41931f5aaaa014bcb90badcc4834c79e502a52c2aafd8154b40507",
+      "original_sha256": "1852ae92f35029b2b87b65eafa6e02d8fbf4c2f4ada4cc60af8bb43a7ee0138e",
+      "width": 883,
+      "height": 1000,
+      "preview_bytes": 131852,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/茉幌抬眼一笑，头顶弹出一句「性暗示？」 [cn21_bili_322117356944_0].png"
+      }
+    },
+    {
+      "file": "cn21_pub6f7572_1274889410401271831_0_0.jpg",
+      "bytes": 517118,
+      "sha256": "74daea9ac06a0483096fba6908a958fd5ae3a17cf372ade4bdd305d9095c3e5f",
+      "preview_sha256": "d010076c577f09f3f7faa67176505cf1a0bdb89872145eb0e21347bdbb6fb47a",
+      "thumb_sha256": "06921e5ded7079930bcc92ebd6b46f0fb247d3420e2ce3b048eaceffb379db24",
+      "original_sha256": "74daea9ac06a0483096fba6908a958fd5ae3a17cf372ade4bdd305d9095c3e5f",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 130462,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/以为自己是丰川祥子的神秘马娘 [cn21_pub6f7572_1274889410401271831_0_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_bili_310106218208_0.png",
+      "bytes": 421891,
+      "sha256": "edc9eb66eda6135ca1e764d1580c9c259ee0519701a9b2f51802416e78655c2c",
+      "preview_sha256": "d804380f6a1a4763523ff1c2d308b28beccd024c0d1d162135073ac25e690a1b",
+      "thumb_sha256": "faef075c06d7fccc1d240b099290eab9387cbcf0e0aabc7be265ddd043aa8b31",
+      "original_sha256": "edc9eb66eda6135ca1e764d1580c9c259ee0519701a9b2f51802416e78655c2c",
+      "width": 578,
+      "height": 953,
+      "preview_bytes": 36316,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/抱着吉他飞踢的橘芽衣（现场） [cn21_bili_310106218208_0].png"
+      }
+    },
+    {
+      "file": "cn21_bili_310106218208_1.png",
+      "bytes": 1124997,
+      "sha256": "9e214542af46a4389df86523f23f084322f2b74f4a8b78a48c5cecd0141c3329",
+      "preview_sha256": "1a82fa447f23b03c954d33160a270f346732a7f9af872c926121ac52437370c9",
+      "thumb_sha256": "cd8850217ffe7581565ca33fbc69de2ab384e9452cfa1e6ff3a93c19a0aece13",
+      "original_sha256": "9e214542af46a4389df86523f23f084322f2b74f4a8b78a48c5cecd0141c3329",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 62868,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-158.zip",
+        "member": "原图/须贺蕾叶抱着吉他，一脚踢到镜头前 [cn21_bili_310106218208_1].png"
+      }
+    }
+  ]
+}
