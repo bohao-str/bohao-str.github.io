@@ -1,0 +1,2885 @@
+{
+  "tag": "bandori-cn-20261121-w035",
+  "files": [
+    {
+      "file": "cn21_tbmobile_9874420550_0.jpg",
+      "bytes": 50209,
+      "sha256": "19cb40969cadafef510d2a76f109974beaece2e3ce0d2d35d5af52acb3c6eb07",
+      "preview_sha256": "36b375e8c9d78838d9376fd3635ef72c071025eecb58984d85ba7f8366d2f60c",
+      "thumb_sha256": "900f0c1913b3b48e9d3fc33f3c18957fadf1919f5dddba02b1c0dfb094e7e7ce",
+      "original_sha256": "19cb40969cadafef510d2a76f109974beaece2e3ce0d2d35d5af52acb3c6eb07",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 10272,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音闭上眼睛，露出满意的微笑 [cn21_tbmobile_9874420550_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9874420550_1.jpg",
+      "bytes": 57773,
+      "sha256": "2262ceaf2a9138f7d882f95e052f506045d32cf8e4e7837f3605c228c344d1eb",
+      "preview_sha256": "5386ed50436536643be0359f54211c486c1d73e72ba3d195129415c1eb5f64c5",
+      "thumb_sha256": "6cce633cb95b63f5360d802b92993729123343c029eb94df32cba613cccaf025",
+      "original_sha256": "2262ceaf2a9138f7d882f95e052f506045d32cf8e4e7837f3605c228c344d1eb",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 11624,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音把手指放在下巴上，陷入沉思 [cn21_tbmobile_9874420550_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9874417143_2.jpg",
+      "bytes": 57741,
+      "sha256": "9993bc252bfcec571a19d96d0ece58346bc8e8f7288c6ca7d2aaba5761573275",
+      "preview_sha256": "6d21399efaf539813433d6f40d7a4081b7f36cf25fa1ed8f9ffed0be8b7eb42f",
+      "thumb_sha256": "320ca2d23650e083acefd1727cfdb2e73e334eab9398eb3c9a10b705cab0a519",
+      "original_sha256": "9993bc252bfcec571a19d96d0ece58346bc8e8f7288c6ca7d2aaba5761573275",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 12398,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音握着方向盘，一边开车一边点赞 [cn21_tbmobile_9874417143_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9796541285_152287460064_6466242a953f.jpg",
+      "bytes": 179013,
+      "sha256": "5cde3ab90e9590ad296815236c324cea82b29a98cd9cfbcee069b816d5f85e39",
+      "preview_sha256": "880ca2f7901ca23b7b7d2cde8cfd71828fabcd967774908967369314a21c9222",
+      "thumb_sha256": "a6510489a1ac71f9e3a540f76a764830cb8f413837aa0040d535a9ad7e02ea55",
+      "original_sha256": "5cde3ab90e9590ad296815236c324cea82b29a98cd9cfbcee069b816d5f85e39",
+      "width": 765,
+      "height": 1000,
+      "preview_bytes": 96944,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音闭上一只眼，向你比个小心心 [cn21_tbfloor_9796541285_152287460064_6466242a953f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9539136676_151759857493_beec6464f570.jpg",
+      "bytes": 307480,
+      "sha256": "003cd925e6ef7eac662c6d03bacb4d64b69e26991895a27a2714ed4bd38ab318",
+      "preview_sha256": "daa60ce5df5fcb7fef3ed0744fc69336f43d0bd643fb0d27a73c3dcacca6c10c",
+      "thumb_sha256": "99a7d7874ec3e41c7b2ead2779ba9d0aa1cefd0031a8adaaab31dcba4a37ed75",
+      "original_sha256": "003cd925e6ef7eac662c6d03bacb4d64b69e26991895a27a2714ed4bd38ab318",
+      "width": 835,
+      "height": 754,
+      "preview_bytes": 49926,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜爱音嘴巴张得圆圆的 [cn21_tbfloor_9539136676_151759857493_beec6464f570].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10894948257_1.jpg",
+      "bytes": 54801,
+      "sha256": "417e20cdcc6954dad351bc278af3fd43d9c4934e0c9b06ee282c60c0393c1c4e",
+      "preview_sha256": "9b62e16d05a56f6e17edae53e2103e4ee0615f1b464b2254acd92363a9f42d6c",
+      "thumb_sha256": "6670ca71bc3feb640e9bde86d194d91587ee78eac27a6af0b33f9808677c7356",
+      "original_sha256": "417e20cdcc6954dad351bc278af3fd43d9c4934e0c9b06ee282c60c0393c1c4e",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 10782,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音两手一摊，等着你回答 [cn21_tbmobile_10894948257_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9690893093_0.jpg",
+      "bytes": 108944,
+      "sha256": "49be8cea7a33cbf2a345bd8ddd1799b386923cc6c4968686dbcc436e267fb60a",
+      "preview_sha256": "dba6f767610b76bce129ee1de1aac1d25d2c625358ccff9eea3be60ec73eabca",
+      "thumb_sha256": "eafaf8065b2bd3e379c9f92e84ea09c8d7e6b880c26467f42648214b74eefaeb",
+      "original_sha256": "49be8cea7a33cbf2a345bd8ddd1799b386923cc6c4968686dbcc436e267fb60a",
+      "width": 884,
+      "height": 1000,
+      "preview_bytes": 91380,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音和一丛粉色鲜花送来早安 [cn21_tbmobile_9690893093_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9428193316_151560761784_52cb3f716eac.jpg",
+      "bytes": 43415,
+      "sha256": "3123ac95b8e25923dc59d605fa23b699a3fe8277a8013b4207b50a0e8dc55557",
+      "preview_sha256": "c9b43008d9ca0b90e2487ed6b99a99859665b4532283511dd2849e688f51283c",
+      "thumb_sha256": "48552bddb1fe4bd04085f6010a8fbe7c2727b94d041de07577512f4a2aacb6b4",
+      "original_sha256": "3123ac95b8e25923dc59d605fa23b699a3fe8277a8013b4207b50a0e8dc55557",
+      "width": 565,
+      "height": 575,
+      "preview_bytes": 43144,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音瞳孔一震：「真……真下头」 [cn21_tbfloor_9428193316_151560761784_52cb3f716eac].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9428193316_151560777864_212574e46098.jpg",
+      "bytes": 23132,
+      "sha256": "aaa899b3e8d1132a5465a2c84a51d8f4e68f177dd88457a6f3f4dc13d250803a",
+      "preview_sha256": "ea6f1b0389ac7360c993cc479532ee562fa5171bd4b88685a002c08a3f463f88",
+      "thumb_sha256": "a2a2f8acfb31aa5ce658adb05bde157b336a4b819a6c6c502a316c98e6d25a4c",
+      "original_sha256": "aaa899b3e8d1132a5465a2c84a51d8f4e68f177dd88457a6f3f4dc13d250803a",
+      "width": 512,
+      "height": 493,
+      "preview_bytes": 19890,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音抬起头，脑袋上挂着一个大问号 [cn21_tbfloor_9428193316_151560777864_212574e46098].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9428193316_151563881785_c5bc1aab27e4.jpg",
+      "bytes": 118080,
+      "sha256": "7b42cea6ad4fcc5d3a195fb5e608fbdf2183f2f93a1d25b77cb7f9d30ade25ed",
+      "preview_sha256": "2bb98b0cf31839c573b331947effbdf78df7c2f876c889254fb13c2b0758df6f",
+      "thumb_sha256": "29ead190b47b1211b76daf7c663f59232c8d6ba1539ef4b4de49cad1d7166aa1",
+      "original_sha256": "7b42cea6ad4fcc5d3a195fb5e608fbdf2183f2f93a1d25b77cb7f9d30ade25ed",
+      "width": 960,
+      "height": 667,
+      "preview_bytes": 28242,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜爱音伸手指了指空白对话框 [cn21_tbfloor_9428193316_151563881785_c5bc1aab27e4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9428193316_151563881785_f506077ff3d3.jpg",
+      "bytes": 26869,
+      "sha256": "0fb62828ad22a67d1a85fd9ca2ea0967244e298c4d8cd5eadc95c394eb1e1106",
+      "preview_sha256": "a8460efd48bb663ff9573d11a9a37d649f7f20a96eb062578514e8310e430abe",
+      "thumb_sha256": "fe07deb3556c48e971ed14ad6626d2c390ade307a2433c315a3fdc149f7b2e7c",
+      "original_sha256": "0fb62828ad22a67d1a85fd9ca2ea0967244e298c4d8cd5eadc95c394eb1e1106",
+      "width": 162,
+      "height": 162,
+      "preview_bytes": 9184,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音在眼角比了个耶，身边星光闪闪 [cn21_tbfloor_9428193316_151563881785_f506077ff3d3].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9741944719_2.png",
+      "bytes": 65886,
+      "sha256": "c613a8f27399e7c98e61c4b57ae0ecf299fd2a93c4611bb9fd4e581c2196e2a7",
+      "preview_sha256": "1812fb1acbc23c2930523b07b77cedae03ac7c5635a7d1c74de585925172cfee",
+      "thumb_sha256": "5acbc368ec4d689d019b36b41d2d507f2c095c635a8e0fe1efc18e6205c6dd23",
+      "original_sha256": "c613a8f27399e7c98e61c4b57ae0ecf299fd2a93c4611bb9fd4e581c2196e2a7",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 15906,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音愣住：「尊嘟假嘟」 [cn21_tbmobile_9741944719_2].png"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9741944719_152150738619_2.png",
+      "bytes": 88332,
+      "sha256": "31dc31f39edc20cafba7d1477b50e1953bb9913b742bc7340507507b63ea104a",
+      "preview_sha256": "f530479f2b12ad43e67aea961420e7a1c280735728112abfad3a3ec8c648ce66",
+      "thumb_sha256": "0849604aea2a50820635b342aac933245311bc1e0cb1578fd4a0bff8c33a1fe2",
+      "original_sha256": "31dc31f39edc20cafba7d1477b50e1953bb9913b742bc7340507507b63ea104a",
+      "width": 620,
+      "height": 620,
+      "preview_bytes": 42570,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音看着手机笑：「嗯＾＾」 [cn21_tbalbum_9741944719_152150738619_2].png"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9741944719_152150738619_3.png",
+      "bytes": 93534,
+      "sha256": "2a4e9b87388e472db524cf67fc0f3ff0dc5572d48311e92a14eacd20b42dc79f",
+      "preview_sha256": "eb2f2e91a7abd90c4648d6d19a5fc9e6941648f9cb1c04aaeb6bd8ae1ed17b98",
+      "thumb_sha256": "d570cae1ce6d44f8311d73d06219d721ac1655ba914049942a8c21ecd67bdbe7",
+      "original_sha256": "2a4e9b87388e472db524cf67fc0f3ff0dc5572d48311e92a14eacd20b42dc79f",
+      "width": 620,
+      "height": 620,
+      "preview_bytes": 49016,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音高兴得冒出音符：「喜欢」 [cn21_tbalbum_9741944719_152150738619_3].png"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9741944719_152150738619_7.png",
+      "bytes": 104027,
+      "sha256": "3ebcaf6ef7d3f7f0766b2da54bece168c11f9684737045b3e44546d1d13f9e2c",
+      "preview_sha256": "c52c8707ce61cdcd01ac04fe71f97d732392d9726b1824f280adb2f73c0bb428",
+      "thumb_sha256": "4deb340040a2d519c6096b03cd256904057275521d4cd21f79752afa16d06e52",
+      "original_sha256": "3ebcaf6ef7d3f7f0766b2da54bece168c11f9684737045b3e44546d1d13f9e2c",
+      "width": 620,
+      "height": 620,
+      "preview_bytes": 55090,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音眼泪汪汪：「要我一直哭吗」 [cn21_tbalbum_9741944719_152150738619_7].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9741944719_152150743000_6b79ef0ba186.png",
+      "bytes": 89240,
+      "sha256": "342902e406c0b8025811dac76340f4efbc8fde6aabad8dba5d8128cfdcfef935",
+      "preview_sha256": "50cc614477d7736db3dbe6b5d03f1a6e325e93ec30448d60a817369c23d00a43",
+      "thumb_sha256": "1b442202323eb7ba3ac7f5b86cac33a7361fa53a3564bc6211dddfa4ee7c0760",
+      "original_sha256": "342902e406c0b8025811dac76340f4efbc8fde6aabad8dba5d8128cfdcfef935",
+      "width": 620,
+      "height": 620,
+      "preview_bytes": 44396,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音闭上眼睛嘟起嘴：「亲亲」 [cn21_tbfloor_9741944719_152150743000_6b79ef0ba186].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9741944719_152150746049_0feb3734c539.png",
+      "bytes": 92349,
+      "sha256": "bf08be7553a9a50658868d7d6f1f28ad7923366436f7ea000ecb639d259425de",
+      "preview_sha256": "392c7e1014135dc8a30546e90e229c2eee8cca2199141c91d6c83d26a5a99399",
+      "thumb_sha256": "5d5ca6de00503173bc814acf2115ae44d32b246af949e28e102596dd85e41ee9",
+      "original_sha256": "bf08be7553a9a50658868d7d6f1f28ad7923366436f7ea000ecb639d259425de",
+      "width": 620,
+      "height": 620,
+      "preview_bytes": 45454,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音吃面吃到泪流满面 [cn21_tbfloor_9741944719_152150746049_0feb3734c539].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9741944719_152151000562_ba85788aae79.jpg",
+      "bytes": 341280,
+      "sha256": "a93d8906672e4bf453d5ce787fd6bc14aa1813e6bedac4844df3909ebf9c6d4b",
+      "preview_sha256": "7397ba8a04995b0d5c2a824a108b6c086426fb1fd069e089548b3dedaa6f6c82",
+      "thumb_sha256": "a0df3c5e5092bab61275544c874fffcf4fef600e750f6aa40d08a14204c405e3",
+      "original_sha256": "a93d8906672e4bf453d5ce787fd6bc14aa1813e6bedac4844df3909ebf9c6d4b",
+      "width": 999,
+      "height": 999,
+      "preview_bytes": 84428,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音眯着眼，红着脸比心 [cn21_tbfloor_9741944719_152151000562_ba85788aae79].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9427819086_151560001063_11.jpg",
+      "bytes": 250739,
+      "sha256": "85bcfee859a9ebd51f879ac93a3e1fc7136dd6bb41843bde7d6509d487a8590a",
+      "preview_sha256": "f4691cb560f3da8f333d6cadf42e493ba3a53ffe06cbd93d7ebd88a9b8f4195f",
+      "thumb_sha256": "32e732ccb6cb3e4056f7e907f236c6b374aec0b3aa13d35741996f9ead98c534",
+      "original_sha256": "85bcfee859a9ebd51f879ac93a3e1fc7136dd6bb41843bde7d6509d487a8590a",
+      "width": 960,
+      "height": 779,
+      "preview_bytes": 39494,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音在黑暗中张大嘴巴 [cn21_tbalbum_9427819086_151560001063_11].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9427819086_151584114625_20.jpg",
+      "bytes": 184305,
+      "sha256": "c3bf387863e60d516738db37ea13793c8d70c5dffe9a9ad73f1a9e3915a6f900",
+      "preview_sha256": "0ce21af1584439348657eb3e603aa5dbee03e954650d2f76473c4e844a496d74",
+      "thumb_sha256": "3cf8971e184d10e688656384f75bc2f644043718123a940a61a1f60f0994897a",
+      "original_sha256": "c3bf387863e60d516738db37ea13793c8d70c5dffe9a9ad73f1a9e3915a6f900",
+      "width": 648,
+      "height": 526,
+      "preview_bytes": 33828,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音用双手把脸捂住：「爱音不想看到这些」 [cn21_tbalbum_9427819086_151584114625_20].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9427819086_151584114625_21.jpg",
+      "bytes": 195260,
+      "sha256": "00a7ba255cde234000231ff184cc013974e6bdce3a8ce0d5e5176679efd9371d",
+      "preview_sha256": "402f9dc39c4b865a87c8eefb7f3509b5a5c3490abce2c74b41d623b270e1fafd",
+      "thumb_sha256": "aad669e7bef2c581d03f49f4bf1916e4f0eaae503d42d0ec9eb80da10b940bce",
+      "original_sha256": "00a7ba255cde234000231ff184cc013974e6bdce3a8ce0d5e5176679efd9371d",
+      "width": 607,
+      "height": 657,
+      "preview_bytes": 35540,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音捂着嘴笑，眼角偷偷瞄你 [cn21_tbalbum_9427819086_151584114625_21].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9427819086_151560001063_25.jpg",
+      "bytes": 92873,
+      "sha256": "19d6a1c84dcd71d95de7f65b2f9ca9ba4d1cba4c1d16e6d3ed9cc93641970167",
+      "preview_sha256": "1ee43cb6685ab8d20b0c4def515c15d3d12ea67ecb29b767684d4a6c68defa6a",
+      "thumb_sha256": "b31b3e114022cf59d391f7011bc74f43f883cde28e101c8f0c4a0db6746b5d10",
+      "original_sha256": "19d6a1c84dcd71d95de7f65b2f9ca9ba4d1cba4c1d16e6d3ed9cc93641970167",
+      "width": 1200,
+      "height": 696,
+      "preview_bytes": 40360,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音笑着把一块空白手机屏幕递到镜头前 [cn21_tbalbum_9427819086_151560001063_25].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9427819086_151564076983_e782a6bcc22f.jpg",
+      "bytes": 316267,
+      "sha256": "6c458acf84e5fc7ec896d20b36f8869ee3cb2e9e51101f0658752a985bfcc7c1",
+      "preview_sha256": "8a9d14868686daad48603be205f040217f3e80835763aff2d4f691621169828c",
+      "thumb_sha256": "881eedf39c87e2c2d350a90355756612fa654cd0951a42e1609a0dff462b9ff8",
+      "original_sha256": "6c458acf84e5fc7ec896d20b36f8869ee3cb2e9e51101f0658752a985bfcc7c1",
+      "width": 960,
+      "height": 540,
+      "preview_bytes": 60978,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜爱音亮出手机，屏幕上的爱心开始催眠 [cn21_tbfloor_9427819086_151564076983_e782a6bcc22f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9427819086_151568550377_6af58f805462.jpg",
+      "bytes": 40758,
+      "sha256": "c5d0ca6b7a8100ad470459e1d8af2261d3a8664de48b84a2285df280e8efa11c",
+      "preview_sha256": "2f2465449fdfe10a9f650263e8dbd7c66625f9e482c62c74d543390d0e236c1d",
+      "thumb_sha256": "4b32b533c5c5e8ae5d206501c69dde4dd31a4a7a8ed394c780911078f97ccd06",
+      "original_sha256": "c5d0ca6b7a8100ad470459e1d8af2261d3a8664de48b84a2285df280e8efa11c",
+      "width": 825,
+      "height": 577,
+      "preview_bytes": 35354,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音脸颊通红，眼睛闪闪发亮 [cn21_tbfloor_9427819086_151568550377_6af58f805462].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9427819086_151669708975_14c1439caa8b.jpg",
+      "bytes": 106753,
+      "sha256": "1ee857372002bb3d604995e9edabfba55073216dbe226457737bfb0194511900",
+      "preview_sha256": "1901dcdb845a866cf0475be151888fff49be3e081a03bc2a5251992bd6ff9a62",
+      "thumb_sha256": "49e36bf28a7f78a402efbde8d6fd0623816c3c4de0f8836685f32791afc62b46",
+      "original_sha256": "1ee857372002bb3d604995e9edabfba55073216dbe226457737bfb0194511900",
+      "width": 1200,
+      "height": 970,
+      "preview_bytes": 58978,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音低下头，半张脸藏进阴影里 [cn21_tbfloor_9427819086_151669708975_14c1439caa8b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9427819086_151731805617_81b1d1cc353f.jpg",
+      "bytes": 463659,
+      "sha256": "fce36f6018bb1f63dd584a14f6e502c36abdb6652ee6f102e868a615f4d7193f",
+      "preview_sha256": "19ee3c7db68ab46cfacfcfe64f658e8ebd266b8a83de0d69a78f84acc8edb9bc",
+      "thumb_sha256": "10ca42e44bdfd727a1bd2b61825f753eeca19d7d0bcb30e87d07d03bc07480a8",
+      "original_sha256": "fce36f6018bb1f63dd584a14f6e502c36abdb6652ee6f102e868a615f4d7193f",
+      "width": 1200,
+      "height": 901,
+      "preview_bytes": 77526,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音趴在桌沿，悄悄抬眼看人 [cn21_tbfloor_9427819086_151731805617_81b1d1cc353f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607997464_151894418719_68db7d4e34a0.jpg",
+      "bytes": 67707,
+      "sha256": "e132a11cb00bc5a46a432f9aa08f74f66228337e76158fb3c192e452d93d466a",
+      "preview_sha256": "da9dd9c6c7b3c5acf05646838dda8f0891cdcfe0333c63dd2b49c7d7c0acab49",
+      "thumb_sha256": "0a7dfbde5f7f9de121357f61bb18ae20765196d220bcf6aa09d711fe98ce89ec",
+      "original_sha256": "e132a11cb00bc5a46a432f9aa08f74f66228337e76158fb3c192e452d93d466a",
+      "width": 315,
+      "height": 368,
+      "preview_bytes": 9498,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音和头顶的表情符号一起愣住 [cn21_tbfloor_9607997464_151894418719_68db7d4e34a0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607997464_151894418719_fe6763841058.jpg",
+      "bytes": 58953,
+      "sha256": "7e1dc1fcd62f779b0fb36064ab0b82de468e947078afeb074faff0b6cf821630",
+      "preview_sha256": "b91ed93feee9fb31d1f0fd392b533663cb2256aa9064e49123fe3d1481a4f370",
+      "thumb_sha256": "cc06ca569c7facdbf5b0ced6e19a9151ff14d0cb10ce6ec9a2f25b4f30e95af2",
+      "original_sha256": "7e1dc1fcd62f779b0fb36064ab0b82de468e947078afeb074faff0b6cf821630",
+      "width": 268,
+      "height": 268,
+      "preview_bytes": 15644,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音双手一举：「现在是，幻想时间！」 [cn21_tbfloor_9607997464_151894418719_fe6763841058].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607997464_151899793530_6a816c315289.jpg",
+      "bytes": 189996,
+      "sha256": "8613e9d7d12216545686516c38cfa7d151c779a00cb6de153b1abf18f51259ab",
+      "preview_sha256": "63a4f81a75c472fe8c6c22f9fd81dbda420b6146699bac821901fc73156ab2aa",
+      "thumb_sha256": "9de273946d94c3e4a125033d9f0dc6d9e8c44d5fd7d1e766dd754eabda1aca17",
+      "original_sha256": "8613e9d7d12216545686516c38cfa7d151c779a00cb6de153b1abf18f51259ab",
+      "width": 690,
+      "height": 905,
+      "preview_bytes": 35922,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音握紧拳头，头顶浮现愤怒的表情 [cn21_tbfloor_9607997464_151899793530_6a816c315289].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9428193316_2.jpg",
+      "bytes": 56434,
+      "sha256": "15ab8a30743b5293cb27a484421978a74a589316915e25e6cd89f38c4329b796",
+      "preview_sha256": "f305bfec9df04e8e08bcba27e1e19e65d353ed22a2093d8f174baa98cd8cce09",
+      "thumb_sha256": "0f14fcf416040e6271223f28a3c0aaacde9779b9b3708fed23181e2007176996",
+      "original_sha256": "15ab8a30743b5293cb27a484421978a74a589316915e25e6cd89f38c4329b796",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 13042,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜爱音攥紧双拳，咬着牙瞪你 [cn21_tbmobile_9428193316_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10291628607_152964782174_5ec7b0663505.jpg",
+      "bytes": 387641,
+      "sha256": "6801d7cda51ee54c9f1a1ffdb1fe6fe7b2a0450f329e8bc2acc92df594c264f9",
+      "preview_sha256": "60058cbbb0a5a2550e1cc7ebef28ddc4af7dd586fa2b5dc271ac55ce71dea75f",
+      "thumb_sha256": "5375c6e22b353bd5c484f077e38f86b68e13f4d7c836125074b2ce356b29522c",
+      "original_sha256": "6801d7cda51ee54c9f1a1ffdb1fe6fe7b2a0450f329e8bc2acc92df594c264f9",
+      "width": 1156,
+      "height": 1000,
+      "preview_bytes": 38730,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/迷你爱音站在黑暗里，嘴角挂着冷汗 [cn21_tbfloor_10291628607_152964782174_5ec7b0663505].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534211858_6118878be31a.jpg",
+      "bytes": 72258,
+      "sha256": "01e364b3842301534c6fac6c18c4c2f41a540f0ec3e2f2e49ab7e40eafde248a",
+      "preview_sha256": "b2234b460b1d63d49fb0460ac03580d84e7614c84abc63b338d0a01164d268aa",
+      "thumb_sha256": "be8ec9afaf481f471b45b78c5213150f8aca3b398fb4919e136756ef4989ae22",
+      "original_sha256": "01e364b3842301534c6fac6c18c4c2f41a540f0ec3e2f2e49ab7e40eafde248a",
+      "width": 611,
+      "height": 628,
+      "preview_bytes": 32222,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音突然变成了黄色笑脸 [cn21_tbfloor_9413808345_151534211858_6118878be31a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534269856_9ae7e80230a2.jpg",
+      "bytes": 220834,
+      "sha256": "5cf1c66ca6a251bfdbb52d0739d43989337fc2476df9bc273cdc3d33152e87b9",
+      "preview_sha256": "2f3306296fbe871c62b9e8c698f327d65ac9fadc62f86b79cca86bea5be87056",
+      "thumb_sha256": "23f4d168727117b3111fe9ac273f532ccd9d5261740bd4078a96e4860cbfcbee",
+      "original_sha256": "5cf1c66ca6a251bfdbb52d0739d43989337fc2476df9bc273cdc3d33152e87b9",
+      "width": 768,
+      "height": 768,
+      "preview_bytes": 38244,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音凑近镜头，两眼睁得圆圆的 [cn21_tbfloor_9413808345_151534269856_9ae7e80230a2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534269856_6212d9e70807.jpg",
+      "bytes": 840161,
+      "sha256": "416239fb1861178c50674c22032a3af94bb7d568837b3f98d93d9d572e8c9f97",
+      "preview_sha256": "72bdd94036dc6615e066a3e839d632794c828338a23701c78f2c9adbf9049574",
+      "thumb_sha256": "80f5ad8fbc2bf88059a78532d4b5b6571eed58a4bf8d1c1354aef84fad4069b6",
+      "original_sha256": "416239fb1861178c50674c22032a3af94bb7d568837b3f98d93d9d572e8c9f97",
+      "width": 749,
+      "height": 1000,
+      "preview_bytes": 86912,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音玩偶戴上超大黑框眼镜 [cn21_tbfloor_9413808345_151534269856_6212d9e70807].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534269856_738a145b7922.jpg",
+      "bytes": 433504,
+      "sha256": "14ddf92205127cd02b7c64ca2edc7e9abd970b4fbd7113e95c47270ee6d167e7",
+      "preview_sha256": "8dfd917634c7f955048d4d40ec35a96506021e9c30e608a2e5396317b9448662",
+      "thumb_sha256": "a8529ebefa87e7ffe97060516aa0a03332860fa057ae06943c25ee0e08695822",
+      "original_sha256": "14ddf92205127cd02b7c64ca2edc7e9abd970b4fbd7113e95c47270ee6d167e7",
+      "width": 960,
+      "height": 864,
+      "preview_bytes": 91854,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音的三种甜度，无糖、半糖、全糖 [cn21_tbfloor_9413808345_151534269856_738a145b7922].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534269856_292fdefca9c8.jpg",
+      "bytes": 463029,
+      "sha256": "a185cba5dfd3aca6f7567d245405d76fe35a35a901d4236979c45d3d9de1c908",
+      "preview_sha256": "99cc88919f22b3f99e4105a31cc16e52edca7ba38ce5321e06615733e5dc638d",
+      "thumb_sha256": "7f6eb05c26c757e3dc5c67ee9d0038894ba53a60c23cb68ddfd84734bd572952",
+      "original_sha256": "a185cba5dfd3aca6f7567d245405d76fe35a35a901d4236979c45d3d9de1c908",
+      "width": 641,
+      "height": 1000,
+      "preview_bytes": 36588,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/画面褪色，爱音说「我再也不会笑了」 [cn21_tbfloor_9413808345_151534269856_292fdefca9c8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534391564_36292e89ed55.jpg",
+      "bytes": 194555,
+      "sha256": "24d7c2cf18ed1830e56322579b2735e9eee9964c4e0c2fb471c56953d9e19b08",
+      "preview_sha256": "95f2a38456c405abfe64d163e12a2dbc9b74f9e6efa2ee52c9423573d5b74642",
+      "thumb_sha256": "3b4074662dd16aaf99227370bf659e2af4b390fd1c8503e585c2a095088194f8",
+      "original_sha256": "24d7c2cf18ed1830e56322579b2735e9eee9964c4e0c2fb471c56953d9e19b08",
+      "width": 836,
+      "height": 1000,
+      "preview_bytes": 55574,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音双手合十：「只能说求放过」 [cn21_tbfloor_9413808345_151534391564_36292e89ed55].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534393791_9b7fb4515938.jpg",
+      "bytes": 429052,
+      "sha256": "9a7d4b9de478a088238c515d14ac01d6f3e74104207c89beff8b5d56734eb46d",
+      "preview_sha256": "9d17d39ba55b279f2e4818409115388f9b88c86e57d9f5d374f7c69f8296a0d0",
+      "thumb_sha256": "f48ae1878edde841a86346758dfd6593a3005c56d7096785baa9d06945d43bb9",
+      "original_sha256": "9a7d4b9de478a088238c515d14ac01d6f3e74104207c89beff8b5d56734eb46d",
+      "width": 894,
+      "height": 1000,
+      "preview_bytes": 84290,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音一手捂嘴，一手抹眼泪 [cn21_tbfloor_9413808345_151534393791_9b7fb4515938].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534395606_90441f59a54b.jpg",
+      "bytes": 149221,
+      "sha256": "096810f82f8fe93e5c2077a5006b00deecefbbe895182f96786969c83ac24210",
+      "preview_sha256": "655c3d7cd6cb875801674dd09c6513215df23da844d8a7a80a0284ff3318f1ee",
+      "thumb_sha256": "5bf1157d2105d3b5e596f4c1c992d9633e53adeb576fc95e06b1cf3da37aa960",
+      "original_sha256": "096810f82f8fe93e5c2077a5006b00deecefbbe895182f96786969c83ac24210",
+      "width": 720,
+      "height": 720,
+      "preview_bytes": 19158,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜爱音气得咬牙，双拳都攥圆了 [cn21_tbfloor_9413808345_151534395606_90441f59a54b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534395606_7dfc8ce49807.jpg",
+      "bytes": 235208,
+      "sha256": "8fe25c3bd7c800b5e8c837c9036e15c84318585692281da3a43023d1148eecfa",
+      "preview_sha256": "6d97846d84568c52b8947858ee7d2b3bf871795d9c5a2a9332e48c5ffd43997f",
+      "thumb_sha256": "f0a855398bf70449a858baa447b4dcbd37c82d69a7cd4f2e1a1e07e551ea5c5f",
+      "original_sha256": "8fe25c3bd7c800b5e8c837c9036e15c84318585692281da3a43023d1148eecfa",
+      "width": 702,
+      "height": 718,
+      "preview_bytes": 72018,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音盯着手机脸红，头顶跳出叹号 [cn21_tbfloor_9413808345_151534395606_7dfc8ce49807].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534397285_0a4cea4a6e1c.jpg",
+      "bytes": 627997,
+      "sha256": "918344cdc4a5a4e575302bc359658e7560ea651fbabddc554b843847f7cc20ae",
+      "preview_sha256": "95dacd8d16805ac225f39aec0b6ce132e9126fa3774f7c7bdf755f74bb5b31f0",
+      "thumb_sha256": "b854462039c7469b0506ae8db87f72370bd067264aedaec955ed610fae4e3bf8",
+      "original_sha256": "918344cdc4a5a4e575302bc359658e7560ea651fbabddc554b843847f7cc20ae",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 87022,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音围上红围巾，喜气洋洋地拜年 [cn21_tbfloor_9413808345_151534397285_0a4cea4a6e1c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151534966055_82a97dfa9721.jpg",
+      "bytes": 107760,
+      "sha256": "11aa6dd4b609e863323903c0ece04ab324c7bd1876578c05c012b0ac21284991",
+      "preview_sha256": "56ef5b97c1e9efa95a036064e235a20b2c310453ab36ad8181faa92af2ec289f",
+      "thumb_sha256": "d808987453759eedbcc1057a9fa712674a5a44ccd597c0c04978b746a2eab730",
+      "original_sha256": "11aa6dd4b609e863323903c0ece04ab324c7bd1876578c05c012b0ac21284991",
+      "width": 580,
+      "height": 406,
+      "preview_bytes": 23380,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音额头冒汗，僵硬地挤出一个「不」 [cn21_tbfloor_9413808345_151534966055_82a97dfa9721].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151535132235_fb6eac83371d.jpg",
+      "bytes": 164718,
+      "sha256": "d4af7312070b99bb89f993d57a41741b65e7baf99da8eb88f0a994deb57092b1",
+      "preview_sha256": "6639021755ac86d3f5e5e02aef35acfd2d128720863342dcf191b13d365d4aa5",
+      "thumb_sha256": "7fd0de59e46b97b7bbef31f341e4939258e93f914d92a8725d104031da9229ae",
+      "original_sha256": "d4af7312070b99bb89f993d57a41741b65e7baf99da8eb88f0a994deb57092b1",
+      "width": 649,
+      "height": 538,
+      "preview_bytes": 40652,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音闭眼吃东西：「我不知道」 [cn21_tbfloor_9413808345_151535132235_fb6eac83371d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151537009434_27a274bb8c37.jpg",
+      "bytes": 121308,
+      "sha256": "65f5eb0bf7310a12c5fdf00379e2c9bed92ad7ee7c6e174e54aa070101787250",
+      "preview_sha256": "3c11d0555c6c721b4bffb501f25217f5832c22c33b3efdfe5270bd1d8a7c8002",
+      "thumb_sha256": "a881dd330e52018c3c19c4b9091704ae3017f7723fc10ab8b8dc15666c67bf71",
+      "original_sha256": "65f5eb0bf7310a12c5fdf00379e2c9bed92ad7ee7c6e174e54aa070101787250",
+      "width": 752,
+      "height": 848,
+      "preview_bytes": 45774,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音连忙摆手：「但这是不能碰的话题」 [cn21_tbfloor_9413808345_151537009434_27a274bb8c37].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_151763944578_398a7509db63.jpg",
+      "bytes": 181095,
+      "sha256": "78d1725bd712d0c8c4f1d07be3090870009fcc717a513f476b9f5595bae7c59b",
+      "preview_sha256": "170117289c9d0daaebecf01074228da85a2b5ad133ddf9ef92ea290d09cd681c",
+      "thumb_sha256": "f5a2fcfd2907296550f71745409e0c70b8e781b7caa1f11730d1071a5931c9ba",
+      "original_sha256": "78d1725bd712d0c8c4f1d07be3090870009fcc717a513f476b9f5595bae7c59b",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 82890,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音一笑，身后亮起一圈金光 [cn21_tbfloor_9413808345_151763944578_398a7509db63].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_152143379961_6f8b806eec2f.jpg",
+      "bytes": 530916,
+      "sha256": "7a9fbf79bc03dcf7f9e77410bd120760c397f84fbec07a48ec13af4a4d5d20a5",
+      "preview_sha256": "0c876f23d22cb8ce265bbc10ae7bc7879354c4d7c73324653e098ee4839eb362",
+      "thumb_sha256": "9e2a8ce1e961aea6503065512550a70965fe969ebf531c463badf6f82a4f5435",
+      "original_sha256": "7a9fbf79bc03dcf7f9e77410bd120760c397f84fbec07a48ec13af4a4d5d20a5",
+      "width": 991,
+      "height": 1000,
+      "preview_bytes": 32834,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音双手抱头，仰天长叹 [cn21_tbfloor_9413808345_152143379961_6f8b806eec2f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9413808345_152543298939_631b76aee4d8.jpg",
+      "bytes": 46795,
+      "sha256": "9381bbd4e8d8daa0d48622d549dcb39b64a472748d3883c0dc2b8fae41f764a4",
+      "preview_sha256": "959856682088af6aa428be1c78210b43c07313af5dc0eec9752a5b4be96169f2",
+      "thumb_sha256": "87be8cb17d01904d28355c6737ee29b3e5d959e8f5cbb14a2bbcc7f58663eb80",
+      "original_sha256": "9381bbd4e8d8daa0d48622d549dcb39b64a472748d3883c0dc2b8fae41f764a4",
+      "width": 536,
+      "height": 477,
+      "preview_bytes": 22116,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音玩偶叼着玫瑰说喜欢你 [cn21_tbfloor_9413808345_152543298939_631b76aee4d8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11189590555_0.jpg",
+      "bytes": 31984,
+      "sha256": "7b09697a1f3a20fd4d51c2176779190e5c5c785e8094a0778c5aab1478b5d084",
+      "preview_sha256": "53a0e54b02b31b3be6ea8c76e60c9f09eb99bfe637b20e137c9f2bbc97219e08",
+      "thumb_sha256": "271bafe8b1f45f03799e964c0330cbd31ba6f1b8beffb3421e7f0843f67c19a7",
+      "original_sha256": "7b09697a1f3a20fd4d51c2176779190e5c5c785e8094a0778c5aab1478b5d084",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 12182,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音压低声音：「气氛太沉重了」 [cn21_tbmobile_11189590555_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11189590555_154133123486_3.jpg",
+      "bytes": 11300,
+      "sha256": "3f2eab8f607e8e7668d6c7cd4f7bb559fc8f3f9337fdedcdff22df0f8b7bd57f",
+      "preview_sha256": "146d537f9915ac8940b1adef0fc351b97889f75778e4f59f6659d1ec86c3f1be",
+      "thumb_sha256": "e2ba16ee4ddcfe57c0766959ca6eeec097c7cba7fa45ba9c1cd69458a45b16af",
+      "original_sha256": "3f2eab8f607e8e7668d6c7cd4f7bb559fc8f3f9337fdedcdff22df0f8b7bd57f",
+      "width": 320,
+      "height": 283,
+      "preview_bytes": 8704,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音眯起双眼，竖起大拇指 [cn21_tbalbum_11189590555_154133123486_3].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11087038569_0.jpg",
+      "bytes": 36100,
+      "sha256": "c0312770f0beb0c5c5887e9cd58a062005bb21b4683333795864303b8a96acff",
+      "preview_sha256": "b3f75f07b8d05e4c860cd7f9af8215336cee0fb068dc34ffa6b42d488f0b553e",
+      "thumb_sha256": "ea8eb2260446a02c504a5a22a8a449bc8518c8a1245513db7a3f3f1f3a2a51d7",
+      "original_sha256": "c0312770f0beb0c5c5887e9cd58a062005bb21b4683333795864303b8a96acff",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 14842,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音侧过脸，气得咬紧了牙 [cn21_tbmobile_11087038569_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11082730193_0.jpg",
+      "bytes": 42336,
+      "sha256": "010c693b8d3ab2e8b7eff463b9681d9040c1aa9431f87244ae2f532f55e43412",
+      "preview_sha256": "1a33fe7b61bec43b63653f617692a2e1ae0077b561f55d8e92add66528334148",
+      "thumb_sha256": "61958cc609d515355e5c6958695accd3ef9cb16e45d4b943839030e76744620b",
+      "original_sha256": "010c693b8d3ab2e8b7eff463b9681d9040c1aa9431f87244ae2f532f55e43412",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 9934,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音红着脸比心：「爱你」 [cn21_tbmobile_11082730193_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11148494373_2.png",
+      "bytes": 59933,
+      "sha256": "e43113ae990f4499a568d3af4017c6734fda934fbc16ab95b60c33588988fa6a",
+      "preview_sha256": "ab0156b28b2ffd071464043b018b0543fa09e097b52007ce106b0d9da8436bd8",
+      "thumb_sha256": "8b2fe44b23cde0b37a47e86571d4fdcf4bdc379757323f099e8e1d62513f09c5",
+      "original_sha256": "e43113ae990f4499a568d3af4017c6734fda934fbc16ab95b60c33588988fa6a",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 13116,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/小恶魔爽世长出翅膀，笑得格外温柔 [cn21_tbmobile_11148494373_2].png"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10043996735_2.jpg",
+      "bytes": 13843,
+      "sha256": "0ed29c1e5307bba7596da0eb1aa361876c854701e2947869f7949e8d8b7e945b",
+      "preview_sha256": "3a534e7538491a3952a5f66d8bf2d402d075794b83dcacae03c4d3e7689504c2",
+      "thumb_sha256": "9c7de9a2aaa2a0c788f8cb174f137642a21e28c172d415c2515471085b941808",
+      "original_sha256": "0ed29c1e5307bba7596da0eb1aa361876c854701e2947869f7949e8d8b7e945b",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 3258,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/初华弹着吉他，音符从头顶蹦出来 [cn21_tbmobile_10043996735_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10171788865_0.jpg",
+      "bytes": 39463,
+      "sha256": "c54a19a369c44a2931986a588f64c08a91c47d0019bdadbe0ec01905bdd10dd3",
+      "preview_sha256": "fe34c491f9665975ac75f41f1eac9e2b33d08c21fb4bd1c08731e6c4f7e3d547",
+      "thumb_sha256": "b139f373e180d48c5d7cd6509d9dea81ac16deac0dc3819e39a53a3057f96702",
+      "original_sha256": "c54a19a369c44a2931986a588f64c08a91c47d0019bdadbe0ec01905bdd10dd3",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 5590,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/初华把黑色帽檐压得低低的 [cn21_tbmobile_10171788865_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10171788865_152798916272_6.jpg",
+      "bytes": 11824,
+      "sha256": "538938aa63e2d680ffc1e7a40efab5f24f0c7e379c2465768b6010a5a34dc863",
+      "preview_sha256": "8a587e7b02af57a41e739a492a25f085c9ccba5a67fca139e676d68d0d8e5eaf",
+      "thumb_sha256": "c134b2b81153b71bf6995d723c7460f0a17d45da204c3c859a6f40fc2e8c28b1",
+      "original_sha256": "538938aa63e2d680ffc1e7a40efab5f24f0c7e379c2465768b6010a5a34dc863",
+      "width": 320,
+      "height": 398,
+      "preview_bytes": 10378,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/初华戴上棒球帽和大圆眼镜 [cn21_tbalbum_10171788865_152798916272_6].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10171788865_153794380914_19c6636a6b73.jpg",
+      "bytes": 109087,
+      "sha256": "83ba3c72c3c77f58d4e349eb806e0c04b347c2668c567c353bd184b1fe93aa7e",
+      "preview_sha256": "03a47dbb6e926c8bf3c23d342b12ce69987d8ef0b395ae770ff950469913235b",
+      "thumb_sha256": "30db15caee68d01b19c54e1394ea64d9859d30ea087c0b72c468e585d6bcbf9e",
+      "original_sha256": "83ba3c72c3c77f58d4e349eb806e0c04b347c2668c567c353bd184b1fe93aa7e",
+      "width": 812,
+      "height": 1000,
+      "preview_bytes": 56870,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/初华头顶长出了两只小狗耳朵 [cn21_tbfloor_10171788865_153794380914_19c6636a6b73].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10725620101_153531098808_0.jpg",
+      "bytes": 22411,
+      "sha256": "182f0fefd4ddf049333b1b0a5ebf557829787a7e8be64f83f0076897224861cc",
+      "preview_sha256": "dea63ce55964c52d1d8798e8ab7571a28c42d62c694c59ec66d0a4abcf92f1d3",
+      "thumb_sha256": "6edf6acbd4be119b8effc965db690eeeb45dbb289a66e5f4f71d0c3d4dc92cd6",
+      "original_sha256": "182f0fefd4ddf049333b1b0a5ebf557829787a7e8be64f83f0076897224861cc",
+      "width": 320,
+      "height": 427,
+      "preview_bytes": 21544,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/初华换上红色足球队服拍证件照 [cn21_tbalbum_10725620101_153531098808_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10153024995_152774021019_5.jpg",
+      "bytes": 187636,
+      "sha256": "34ad8e8ab324dae53726c72e4885f38642da3717bae84b6fa390ba13b2fee116",
+      "preview_sha256": "5d43cb4c0cf94ae2a7a638dc73c5c95fe13e591926f1fec99ac6571c2ffecb29",
+      "thumb_sha256": "f64cf5acf7490bbf6864086a0a4d65a34fe4779007c980fa37a8f68fbfefe0b3",
+      "original_sha256": "34ad8e8ab324dae53726c72e4885f38642da3717bae84b6fa390ba13b2fee116",
+      "width": 1200,
+      "height": 884,
+      "preview_bytes": 67666,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/小祥举着手写牌：「何意味？」 [cn21_tbalbum_10153024995_152774021019_5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10153024995_152774049454_e246e9be1a2b.jpg",
+      "bytes": 334861,
+      "sha256": "3c6f15d507ea8129924f601c2161be21c830431836370b7a816d1f85f6e0b086",
+      "preview_sha256": "105eeef2d810daf3795c40b3cb897a059b8b326e690821f67adc95749d5500b7",
+      "thumb_sha256": "cd6592b69e034b097d6560868ea64fd5a0f55508593d57122648030a59d4ddb8",
+      "original_sha256": "3c6f15d507ea8129924f601c2161be21c830431836370b7a816d1f85f6e0b086",
+      "width": 1122,
+      "height": 1000,
+      "preview_bytes": 149680,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/小祥拿起筷子：「您好，我吃一点」 [cn21_tbfloor_10153024995_152774049454_e246e9be1a2b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10994604092_2.jpg",
+      "bytes": 8268,
+      "sha256": "b14f7846f28cda0ad40c811802884d2dd1d45b05f403d2241de3ea83b6c34bc8",
+      "preview_sha256": "c1312e5f67498d48c60b2e5305e95c2a1cae9cda06bb228630aa6dd4eb46f66a",
+      "thumb_sha256": "49b90d151a012a230ef38ccc20e142d9af6d5eed0977ea5c81fe36043173b7bf",
+      "original_sha256": "b14f7846f28cda0ad40c811802884d2dd1d45b05f403d2241de3ea83b6c34bc8",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 9048,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉瞪大眼睛：「空调有空调的生存方式」 [cn21_tbmobile_10994604092_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11026151270_154040403833_d756613f530a.jpg",
+      "bytes": 691824,
+      "sha256": "af54ae4236ef5936853961d25659c58cb1b795ae5b339520a1a975ff573db808",
+      "preview_sha256": "75ec7bccd6f2a536c0307b4302a0d91a8b4def94a16a3f07c56d767eb81dcb7e",
+      "thumb_sha256": "5a8e7a0eea016394fae275be32687154967fb88a970211608db0d761d6681a0e",
+      "original_sha256": "af54ae4236ef5936853961d25659c58cb1b795ae5b339520a1a975ff573db808",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 60512,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉微微歪头，朝镜头伸出手 [cn21_tbfloor_11026151270_154040403833_d756613f530a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11026151270_154040404126_55b9f0905c91.jpg",
+      "bytes": 684257,
+      "sha256": "fe0ef99be2575b8ca848d993f45d89d5a8d9c47a0be98ec424867ed24c0ec667",
+      "preview_sha256": "eeb1f66a24ff5655d76439f13d1f452a48cbf2e281805ecf50d43fd770d17b21",
+      "thumb_sha256": "35d47200decce921290fed363ee588efaf1a5bf41e845c88729fed2ed00c8540",
+      "original_sha256": "fe0ef99be2575b8ca848d993f45d89d5a8d9c47a0be98ec424867ed24c0ec667",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 56076,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉仰头大喊：「但我全都接受」 [cn21_tbfloor_11026151270_154040404126_55b9f0905c91].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10867668929_153721875601_5.jpg",
+      "bytes": 19775,
+      "sha256": "7863bd10cee524c651d63cdb533e414fa22c883d043b59e8af24f3264953e358",
+      "preview_sha256": "a77dfa2d3f023284ad18ec5d431c2b688b07784f35c8ff7485251833cf30326d",
+      "thumb_sha256": "2573850def16da176104545dfb9d29f65c1bdaff7b8a3316826d6e088d3d0ee2",
+      "original_sha256": "7863bd10cee524c651d63cdb533e414fa22c883d043b59e8af24f3264953e358",
+      "width": 165,
+      "height": 165,
+      "preview_bytes": 5074,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉闭上双眼，轻轻叹气 [cn21_tbalbum_10867668929_153721875601_5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10867668929_153721874278_17.jpg",
+      "bytes": 183085,
+      "sha256": "fde10508a3d03722570463f75650a9654aa827233421eca9732cbd8bcfc9363c",
+      "preview_sha256": "095aadf1cf8ffc1a004915632b4ac230ac1353185b2e19e154baea1791d8d908",
+      "thumb_sha256": "b8cc6866bd242de8884b183fca3ad7127126df9ff3203206927891a294595505",
+      "original_sha256": "fde10508a3d03722570463f75650a9654aa827233421eca9732cbd8bcfc9363c",
+      "width": 710,
+      "height": 710,
+      "preview_bytes": 30458,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉嘴巴微张，半天没接上话 [cn21_tbalbum_10867668929_153721874278_17].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10867668929_153721874278_18.jpg",
+      "bytes": 240439,
+      "sha256": "757fb63d1febd7455f05a564bfe6ba5267d8ad94d45a2d07650265eac2a142a1",
+      "preview_sha256": "04eec696fa9579f967c30bae895b45e6c4715d9e190abc7b306b01469924c3bd",
+      "thumb_sha256": "bf7f50e8d4eeaedee092dd4cbf4648f33b6f26fe5a52b27cd96319a7df70afd0",
+      "original_sha256": "757fb63d1febd7455f05a564bfe6ba5267d8ad94d45a2d07650265eac2a142a1",
+      "width": 823,
+      "height": 823,
+      "preview_bytes": 30818,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉笑着用食指点了点脸颊 [cn21_tbalbum_10867668929_153721874278_18].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10867668929_153721874278_19.jpg",
+      "bytes": 207693,
+      "sha256": "8a5b8f72af4e7b9be557d36c12b01e2e2a8f1b6971ecff02ab5c7204d8ba4f04",
+      "preview_sha256": "543b5c74b4fb0d05c6e9662e25a23657f3473b3483692136cd20b64a83fe4b14",
+      "thumb_sha256": "2d4209c46d15556ac41b4200d365d3f826b8bff73d36505ba0386e8d5bd55828",
+      "original_sha256": "8a5b8f72af4e7b9be557d36c12b01e2e2a8f1b6971ecff02ab5c7204d8ba4f04",
+      "width": 748,
+      "height": 748,
+      "preview_bytes": 27538,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/薇欧拉咬着嘴唇，眼神一下子委屈起来 [cn21_tbalbum_10867668929_153721874278_19].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10867668929_153722796479_152eed6cbd15.jpg",
+      "bytes": 38473,
+      "sha256": "5f671d61129a7586d07f531c160193907767ef2ece20e46c43d762bb2ed60d9c",
+      "preview_sha256": "13a4d921ff38203be0342b177aab915d27efb27b5028dec4b9ebee0e4f94039c",
+      "thumb_sha256": "bab775a7c12221518bcb55dbd8adde1ee86e38638f21ae41a1686518f73b28d6",
+      "original_sha256": "5f671d61129a7586d07f531c160193907767ef2ece20e46c43d762bb2ed60d9c",
+      "width": 439,
+      "height": 540,
+      "preview_bytes": 43410,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/眼镜由乃：「谢谢，帮大忙了」 [cn21_tbfloor_10867668929_153722796479_152eed6cbd15].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607697056_151881170802_524327a2afbb.jpg",
+      "bytes": 32956,
+      "sha256": "342d6be56d45542d6aa1fa53673154846d0cefb1f8eaa806caee9ee2b7d67e22",
+      "preview_sha256": "7a530983316e7716ba3dfef1c379879fa8797fa39ec3232ee86a00721e26de98",
+      "thumb_sha256": "10d071e6db47574d47d6b363547603dcfff78a4b860da0a2069bd1f26ff41b3f",
+      "original_sha256": "342d6be56d45542d6aa1fa53673154846d0cefb1f8eaa806caee9ee2b7d67e22",
+      "width": 173,
+      "height": 255,
+      "preview_bytes": 9660,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/立希拿着鼓棒，回头挤出一个笑 [cn21_tbfloor_9607697056_151881170802_524327a2afbb].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607697056_151881172574_e81d229bcc9d.jpg",
+      "bytes": 66694,
+      "sha256": "7aacf7ff6686fcffc2ecb5dea08c2141da41a3893f9095512a0a838da5ab0a5d",
+      "preview_sha256": "7f4a8be8019a0b517163f46eb9661489dd7e51cec3b40d78131ceccecf10bcc7",
+      "thumb_sha256": "c953ac9adf08d7dc96d36a7502f4b6f53e2e9f4b6cd94fc95694d48ddcaa9342",
+      "original_sha256": "7aacf7ff6686fcffc2ecb5dea08c2141da41a3893f9095512a0a838da5ab0a5d",
+      "width": 303,
+      "height": 434,
+      "preview_bytes": 15574,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/立希疑惑地摊开手，等一个解释 [cn21_tbfloor_9607697056_151881172574_e81d229bcc9d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11049777209_153965366156_167bbd3bc469.jpg",
+      "bytes": 36485,
+      "sha256": "bce48c4c6ed83b23e1f1d1ce8064b0c283086e944209f38aad3afb11a299b496",
+      "preview_sha256": "2d89283cf8925f8253f8a044b58d69439d2f191dd66015c37e85bc4460f4a06e",
+      "thumb_sha256": "62967c5f51a2f66bcbebac11d7468e939d5b1303a0181697c290ab727b907b75",
+      "original_sha256": "bce48c4c6ed83b23e1f1d1ce8064b0c283086e944209f38aad3afb11a299b496",
+      "width": 219,
+      "height": 219,
+      "preview_bytes": 14200,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/画面底下冒出立希的半张脸 [cn21_tbfloor_11049777209_153965366156_167bbd3bc469].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11049777209_153965369113_cd16534f8990.jpg",
+      "bytes": 201104,
+      "sha256": "42ef569e206b93f41a4dbe8a761b68990c738e2fadba2d1bd460929144feb2bf",
+      "preview_sha256": "63b5c03b997a31c1077caaeba5e1402f6fc535d24924b70e68fd05e71b601235",
+      "thumb_sha256": "6c6b25590a6c4f097d68c09960133b7aed7bfdb00d2017b3f1a285db3af37482",
+      "original_sha256": "42ef569e206b93f41a4dbe8a761b68990c738e2fadba2d1bd460929144feb2bf",
+      "width": 720,
+      "height": 576,
+      "preview_bytes": 36774,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/立希坐在鼓架后面，竖起大拇指 [cn21_tbfloor_11049777209_153965369113_cd16534f8990].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11049777209_153967205209_d9cac1d23dfe.jpg",
+      "bytes": 228960,
+      "sha256": "7426cfd82e2b8160b3f2d9603d38dd151a5a589868031dc58ba12f3c60a53c8b",
+      "preview_sha256": "dbb3a98ad63eed01e44c37ed556c63cbc9097e034813556c446aa811b491c9f2",
+      "thumb_sha256": "2f58bfc871eb0185710d3dbfc5e5f109116521595cb7395bd5134c043f956560",
+      "original_sha256": "7426cfd82e2b8160b3f2d9603d38dd151a5a589868031dc58ba12f3c60a53c8b",
+      "width": 1152,
+      "height": 864,
+      "preview_bytes": 99700,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/立希抱着一大捧玫瑰，肩上搭着小熊猫 [cn21_tbfloor_11049777209_153967205209_d9cac1d23dfe].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11049777209_153965369113_6e4a1927b8d4.jpg",
+      "bytes": 168367,
+      "sha256": "24992c3b1ee5bb49f782261f769e9722159cf48608ae9df0de63d3f396dc6970",
+      "preview_sha256": "2574fd8f78526ee3b7dda0488772f339e2bc0654a00399e13daaf8831ca64c0d",
+      "thumb_sha256": "5268939c710d7cf669faa67747b715e8033925cbcba16ebcdd432a6f268bb7dc",
+      "original_sha256": "24992c3b1ee5bb49f782261f769e9722159cf48608ae9df0de63d3f396dc6970",
+      "width": 720,
+      "height": 608,
+      "preview_bytes": 26854,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/立希在夜里抱着乐奈，伸手比了个三 [cn21_tbfloor_11049777209_153965369113_6e4a1927b8d4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11049777209_153970321574_95ee3bbcc2e9.jpg",
+      "bytes": 105115,
+      "sha256": "4b429512765dbeeb95da5f37fe4a91a2a2d2ce053b6ee645dce0ea7672023087",
+      "preview_sha256": "cff257bf428d1de9bccddc452739af451366d02d90b26ec2f77b208e8bc9fef1",
+      "thumb_sha256": "26b5a526f9d73d299777aee1fdae425698062aaa785e23bf7398dfc4dda4ce45",
+      "original_sha256": "4b429512765dbeeb95da5f37fe4a91a2a2d2ce053b6ee645dce0ea7672023087",
+      "width": 706,
+      "height": 1000,
+      "preview_bytes": 43098,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-170.zip",
+        "member": "原图/爱音和立希抬起腿，下一格就扭打在了一起 [cn21_tbfloor_11049777209_153970321574_95ee3bbcc2e9].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_11079975733_154005530712_d2e9521e6a51.jpg",
+      "bytes": 322075,
+      "sha256": "31256a7ad80b6de21f72b9b36e61cf13de1f9ec8f282ea493acd4b1a7fe99668",
+      "preview_sha256": "7ac795f6b28fe0d1553d948f450afad8f948c13fdf98dad608f62774cc26bd7d",
+      "thumb_sha256": "03f1fbd9c7aa4bf8a9c5987809568ff41bebeee70faeca6bea188c4bc417b6d6",
+      "original_sha256": "31256a7ad80b6de21f72b9b36e61cf13de1f9ec8f282ea493acd4b1a7fe99668",
+      "width": 1200,
+      "height": 546,
+      "preview_bytes": 34780,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/奏多对着镜头坐好，露出一本正经的微笑 [cn21_tbfloor_11079975733_154005530712_d2e9521e6a51].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642240959_fa1844518fbe.jpg",
+      "bytes": 145386,
+      "sha256": "64b829b5788d0de77720a6f2ecd9e5c1e506f2eba78bdd835541eda1228d15bd",
+      "preview_sha256": "01a70ad961d31d35f32bb895c8bbc44cedefe166cf3f8f68b4321cbb3060b865",
+      "thumb_sha256": "1387e86acf8b15b95b7a1316669ece1b6f9d93d5f317e7bbc07e49e188b1887f",
+      "original_sha256": "64b829b5788d0de77720a6f2ecd9e5c1e506f2eba78bdd835541eda1228d15bd",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 41878,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦愣愣地捏着领口，额头冒汗 [cn21_tbfloor_9473252648_151642240959_fa1844518fbe].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642242003_18e50b963115.jpg",
+      "bytes": 160048,
+      "sha256": "88b526485da67b4a75d0b9e333abeddfb060ff2d92946d53ecca507d6e26bb2b",
+      "preview_sha256": "f91ff13bcce0148425a1b8ef84ec1aa14704e58095bc9f3f306067406116c428",
+      "thumb_sha256": "9eb2fdd888966a3ec1278645c0c8db2c1e1a29078bb9836b40c5bcc510a65302",
+      "original_sha256": "88b526485da67b4a75d0b9e333abeddfb060ff2d92946d53ecca507d6e26bb2b",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 47882,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦稍稍一歪头，旁边亮起三道黄光 [cn21_tbfloor_9473252648_151642242003_18e50b963115].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642246478_d8fa78dfebec.jpg",
+      "bytes": 165641,
+      "sha256": "7993c457b7ccedba31d33d20806b8084bc81d9804e0e580320cd8c4f157c05dc",
+      "preview_sha256": "6a60c52685f14d74f1562e3212f025b910a99d66afff008ca3a4703c46e6c549",
+      "thumb_sha256": "bdc48d6fa8c5939d179acf926b05c6fc1200057e7941d697b713ec38674109dc",
+      "original_sha256": "7993c457b7ccedba31d33d20806b8084bc81d9804e0e580320cd8c4f157c05dc",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 65320,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦把粉色吉他架到话筒前 [cn21_tbfloor_9473252648_151642246478_d8fa78dfebec].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642249016_6aaa96ef95c3.jpg",
+      "bytes": 141916,
+      "sha256": "70d2b443e563980c3ad63ecb32e33a5f0e18b7369d26322bceb1823bd10ba9c4",
+      "preview_sha256": "05e03ab0a8aecb66cd24235daa57e14d494d6b82e39b176601913d2b694c11be",
+      "thumb_sha256": "211f4bc9010d35e15038608e549eee3bb6f36f743a72b162050a8de92eab6c29",
+      "original_sha256": "70d2b443e563980c3ad63ecb32e33a5f0e18b7369d26322bceb1823bd10ba9c4",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 42094,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦闭着眼睛转身，头发都飘起来了 [cn21_tbfloor_9473252648_151642249016_6aaa96ef95c3].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642253848_3f1fdcc5d36b.jpg",
+      "bytes": 139867,
+      "sha256": "cf078cfe932bfef4a6d1a27d06e4cfa524721ed1f30d01f203b21172d87f7b07",
+      "preview_sha256": "4c4e09db9d67f6ca821ce11e09776921e53122a8db3cb71d29fbc213d6365936",
+      "thumb_sha256": "404cef14881eab16412153c5211763217b9d6f343c185b8afdda7d6bed1413a6",
+      "original_sha256": "cf078cfe932bfef4a6d1a27d06e4cfa524721ed1f30d01f203b21172d87f7b07",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 51884,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦戴着贝雷帽打起了瞌睡 [cn21_tbfloor_9473252648_151642253848_3f1fdcc5d36b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642255319_686f7b1d1a45.jpg",
+      "bytes": 156943,
+      "sha256": "f002c6a759e86c38024abe5c4f26ae63287229f0622541e2d65f5f8e47a1b33f",
+      "preview_sha256": "b5d8690aa69ee0cbb1e17b2896468c433f4b939d71ba1a0741f90384e522b284",
+      "thumb_sha256": "a05a1fb26a6c97c9cc9d42bc5b92b42ab7667084942a43ef077ad988eca2dfda",
+      "original_sha256": "f002c6a759e86c38024abe5c4f26ae63287229f0622541e2d65f5f8e47a1b33f",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 49118,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦紧张得两只手缩在胸前 [cn21_tbfloor_9473252648_151642255319_686f7b1d1a45].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642258422_d308fa7f1db2.jpg",
+      "bytes": 152872,
+      "sha256": "3868b03ea2dfd433ad5f4eedf40fce28cd3d180412bb3840975f05ef81370a56",
+      "preview_sha256": "eb4365201770614fc2f0fa5ee7988ad93df04231fe642a16097b6ba2c5344bcd",
+      "thumb_sha256": "4f2ece3194a12e2f1f6567c734d3742170b613dc9996e7b49c790b3d39cdbb31",
+      "original_sha256": "3868b03ea2dfd433ad5f4eedf40fce28cd3d180412bb3840975f05ef81370a56",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 46434,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦拿出手机，斜着眼看向屏幕 [cn21_tbfloor_9473252648_151642258422_d308fa7f1db2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642259532_dec99b98a2ce.jpg",
+      "bytes": 150822,
+      "sha256": "7d3f8b8b6b5a07778059e0335b080467348ad27c55c907ae97192aa49351f3aa",
+      "preview_sha256": "309b972ff2cce393eb2830a4c6acaba2295ef35d47ab4fb0ec2c4b4c5d999cdd",
+      "thumb_sha256": "361f02bc5063215a4ea09028aa27650b281b105ab15fefa1d3dcc7dc7b0d5032",
+      "original_sha256": "7d3f8b8b6b5a07778059e0335b080467348ad27c55c907ae97192aa49351f3aa",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 44734,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦整张脸都沉进了蓝色阴影 [cn21_tbfloor_9473252648_151642259532_dec99b98a2ce].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642266509_58204e282d23.jpg",
+      "bytes": 231386,
+      "sha256": "3d58210a4bf3ee7553a05b880573fedf3b4c8f21900a0272a26c5e83968675f8",
+      "preview_sha256": "60bffa061a4ba2c7c3807dd81255747e12a394f613fc8bc68f784c98066a7760",
+      "thumb_sha256": "e0749d32b7158741d1435dd990c3f224a1f2f54433d2ef333dac011ef3b2805c",
+      "original_sha256": "3d58210a4bf3ee7553a05b880573fedf3b4c8f21900a0272a26c5e83968675f8",
+      "width": 667,
+      "height": 1000,
+      "preview_bytes": 47530,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦抱着粉色电吉他，站在原地发呆 [cn21_tbfloor_9473252648_151642266509_58204e282d23].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642279613_2415c3f2fd5d.jpg",
+      "bytes": 167568,
+      "sha256": "5700f31946bbad312292098ff2fbee9e39fcf8baa5c7ca926995f1838e571d0d",
+      "preview_sha256": "298c00df40a8f62c8b464c54b4de3720a71ec446dcccb2abc6aabc29c92d7f9b",
+      "thumb_sha256": "a6ffa39a8706dd05f2c142d916014340d0334b1c73e16e3460fc17c96be1ef58",
+      "original_sha256": "5700f31946bbad312292098ff2fbee9e39fcf8baa5c7ca926995f1838e571d0d",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 44812,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦在黑暗里亮出一把粉色剪刀 [cn21_tbfloor_9473252648_151642279613_2415c3f2fd5d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642302534_624617554691.jpg",
+      "bytes": 60534,
+      "sha256": "ab558b35a8a0ec31ef21cb525a3211804aaf91660f18690ac0a6cc472407042a",
+      "preview_sha256": "61ec99ceffc624432bf59cfc122c0e692212ce0c2aea06987d062f3b5f8a2865",
+      "thumb_sha256": "f15899c307943f0aa0c476656694d80cd3d9b32f87136c0315ce373ca6866afc",
+      "original_sha256": "ab558b35a8a0ec31ef21cb525a3211804aaf91660f18690ac0a6cc472407042a",
+      "width": 500,
+      "height": 500,
+      "preview_bytes": 21600,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦微笑着说「良かったね」 [cn21_tbfloor_9473252648_151642302534_624617554691].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9473252648_151642308990_aa99649c0d0e.jpg",
+      "bytes": 48331,
+      "sha256": "ca204cc1e8558c08ceb9a99fc3c28e27d983888b322704b8bc533c2e240da34e",
+      "preview_sha256": "4f4b62b7c7f194904245048dc77700c202e61a56fa8a64f2e5074a9bc8e9eaa7",
+      "thumb_sha256": "aeac3899417f51d0fdb92710ebbc38b2ba62c020329a35c1a59232f1533a3d3e",
+      "original_sha256": "ca204cc1e8558c08ceb9a99fc3c28e27d983888b322704b8bc533c2e240da34e",
+      "width": 500,
+      "height": 500,
+      "preview_bytes": 18056,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦闭上眼睛，笑得脸颊通红 [cn21_tbfloor_9473252648_151642308990_aa99649c0d0e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9997117722_153002443280_27e0b8f8830c.jpg",
+      "bytes": 19657,
+      "sha256": "e3f21ced1f37d44674eb399af5006260af7805aa592ff0143b4129ca981ecdee",
+      "preview_sha256": "51ea9ea8d62d035ac73a15fc1c01729ee734cd1c5e98ea1cfba2834bb008a9af",
+      "thumb_sha256": "91f5d5db19d6fe2b0d82ddd3addc94b817f9e02bae278b36cae3857b0292c93f",
+      "original_sha256": "e3f21ced1f37d44674eb399af5006260af7805aa592ff0143b4129ca981ecdee",
+      "width": 182,
+      "height": 173,
+      "preview_bytes": 5716,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦头顶的锅都褪色了：「非常抱歉」 [cn21_tbfloor_9997117722_153002443280_27e0b8f8830c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153609324277_2531f3c60c0c.jpg",
+      "bytes": 34704,
+      "sha256": "a90f50fbfc8f40086f8fd1fe1a95fc025200b7b266ca6d0cb1bc9d8a1450b319",
+      "preview_sha256": "d7adf8e13e4d3f7b2992c3e70783d84f8fabee1a0786f9441d03b54fba30e060",
+      "thumb_sha256": "3b8b40f592e01bfaa964a9f9e105b6f38744efbb31b613fba07c0eb874745735",
+      "original_sha256": "a90f50fbfc8f40086f8fd1fe1a95fc025200b7b266ca6d0cb1bc9d8a1450b319",
+      "width": 673,
+      "height": 728,
+      "preview_bytes": 28712,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦眯起眼睛，满脸写着不信 [cn21_tbfloor_10781043345_153609324277_2531f3c60c0c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153609992824_5008a9d3e1c1.jpg",
+      "bytes": 96219,
+      "sha256": "2e8ba539a00a37e98c487995a3ec0b0c03a3b306f0d3f4a3d6f32401b8200857",
+      "preview_sha256": "5f96ace22a1509334e2707febd34fc51141f356017a16e2335b472a270697039",
+      "thumb_sha256": "cd536145b97115eb2dfee0978ff86fa312cc424dca7dee6f1895cbfb6bbfbb02",
+      "original_sha256": "2e8ba539a00a37e98c487995a3ec0b0c03a3b306f0d3f4a3d6f32401b8200857",
+      "width": 1071,
+      "height": 1000,
+      "preview_bytes": 46142,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦捂嘴一笑，脸都笑红了 [cn21_tbfloor_10781043345_153609992824_5008a9d3e1c1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153609992824_e74b1a82e5e8.jpg",
+      "bytes": 740997,
+      "sha256": "8211995694adbef1ba14b8a77a75d8b75ad7fa4acb04d12931eb67e3a369a1c0",
+      "preview_sha256": "0f36647eb72e15ce5206220a62b943475b485e5dc55176b82a13ff56e302a766",
+      "thumb_sha256": "a84fbd5c5ada8bda79e7952205c540b7b5d225f19c0ee23c7a8a0dc6f59daa58",
+      "original_sha256": "8211995694adbef1ba14b8a77a75d8b75ad7fa4acb04d12931eb67e3a369a1c0",
+      "width": 1058,
+      "height": 1000,
+      "preview_bytes": 56040,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦红着脸，偷偷往旁边瞄 [cn21_tbfloor_10781043345_153609992824_e74b1a82e5e8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153609992824_4bd5a8a9083a.jpg",
+      "bytes": 768659,
+      "sha256": "75bdc8df4a4f5d1b4fbcfd9c393c5744d5f8462fc0e7256f604224b1694eac91",
+      "preview_sha256": "a309b082e14fc91502a0c3dd349b98a47a51a013811eb43498a36df68b95b148",
+      "thumb_sha256": "e9590310b3347fc3384dcb993e03c47c236d9feaebb999f4bf8f9c1983345fe8",
+      "original_sha256": "75bdc8df4a4f5d1b4fbcfd9c393c5744d5f8462fc0e7256f604224b1694eac91",
+      "width": 1049,
+      "height": 1000,
+      "preview_bytes": 67582,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦挑起眉毛，露出得意的坏笑 [cn21_tbfloor_10781043345_153609992824_4bd5a8a9083a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153612698612_894a02708ae8.jpg",
+      "bytes": 166137,
+      "sha256": "655381424b402000c24c97f012c86ecb97e32ed3a49353a4a0587cb7df39522c",
+      "preview_sha256": "e39c98c1ea3c0c168ac3061dc41fba90b324b6bc77bc93b4c837ecfa05bea964",
+      "thumb_sha256": "54874874545d8bcf7f37d4210011ff5ebc704c98cf72ec92cffc957f025da494",
+      "original_sha256": "655381424b402000c24c97f012c86ecb97e32ed3a49353a4a0587cb7df39522c",
+      "width": 749,
+      "height": 1000,
+      "preview_bytes": 81868,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦玩偶隔着手指爱心看你 [cn21_tbfloor_10781043345_153612698612_894a02708ae8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10781043345_153670916337_1d7418a735af.jpg",
+      "bytes": 54767,
+      "sha256": "750858587800e9a0d3d5ed757d98b4b151678fb7df08893d5320e766839985ba",
+      "preview_sha256": "be5345a652cf8bb9f76f6a139f4d1e1491b6f3ff07dc0d75f3cd3a66ec0ac177",
+      "thumb_sha256": "49501130d08497fe85e7288650c02fd0053302bd202f075cf503dfbd878fa514",
+      "original_sha256": "750858587800e9a0d3d5ed757d98b4b151678fb7df08893d5320e766839985ba",
+      "width": 972,
+      "height": 870,
+      "preview_bytes": 46724,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦盯着手里的纸，吓得张大了嘴 [cn21_tbfloor_10781043345_153670916337_1d7418a735af].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10588234395_2.jpg",
+      "bytes": 7084,
+      "sha256": "ddf6310ecf5ed4bf0c19bf0b1ea6d2db1b5783935205e52559c27d300d8a7f22",
+      "preview_sha256": "644055ad60e7b6422a2f86cd2af0bd6063bfc3b8ba6af51a778ac710ff2a813b",
+      "thumb_sha256": "d49fc9aa86f8079c804f3738073ca29d4ae02ed3b81d9e52fa9be618605a15c5",
+      "original_sha256": "ddf6310ecf5ed4bf0c19bf0b1ea6d2db1b5783935205e52559c27d300d8a7f22",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 6952,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦的脑子里浮现出一段回忆 [cn21_tbmobile_10588234395_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153345593917_9f1309e5dfd9.jpg",
+      "bytes": 89021,
+      "sha256": "c472913f00f63213e104349b27eec673634e0fa45f8de19bc15b7d2f062bb329",
+      "preview_sha256": "e8d7da862c55afa1ee87cbbb47f23ad3428424c2bf4a6e65992359999fd5531c",
+      "thumb_sha256": "cba38b2fdf207f4f869af6a2e785e4d955dd9361d9467bda4d5bbd7278295e79",
+      "original_sha256": "c472913f00f63213e104349b27eec673634e0fa45f8de19bc15b7d2f062bb329",
+      "width": 1064,
+      "height": 1000,
+      "preview_bytes": 36418,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦眼神发直，嘴巴张成了圆形 [cn21_tbfloor_10588234395_153345593917_9f1309e5dfd9].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153345909828_04745b5aaa0e.jpg",
+      "bytes": 71487,
+      "sha256": "de7bce8bd45eb45f5c0a93f7e67f9744e994bb80bd990a8629c2da461118e9db",
+      "preview_sha256": "ec630a107415042f35109d84cad9fe96da1f595eaf1d42ddcac14eacea0cfd30",
+      "thumb_sha256": "31633337905c33449d74dc128ce43be74981e449be13267572d71472010b4886",
+      "original_sha256": "de7bce8bd45eb45f5c0a93f7e67f9744e994bb80bd990a8629c2da461118e9db",
+      "width": 316,
+      "height": 338,
+      "preview_bytes": 22806,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦红着脸把薯片递了过来 [cn21_tbfloor_10588234395_153345909828_04745b5aaa0e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153345909828_c1d014855216.jpg",
+      "bytes": 156796,
+      "sha256": "afcd7c27df5d4b9a842f402111a8b4b5ae7da5784724656a02ec2bf068b8853b",
+      "preview_sha256": "1c644f817050f3e433f9e6d2f3e4d4566fddff94b35ad1f40476d2e97fd3c8c9",
+      "thumb_sha256": "74a9f15609234afaa28f14a4aa55edd1baa613b27cc93e2e4b63bc40f61e7812",
+      "original_sha256": "afcd7c27df5d4b9a842f402111a8b4b5ae7da5784724656a02ec2bf068b8853b",
+      "width": 720,
+      "height": 563,
+      "preview_bytes": 28478,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦：「其实不乐意跟你分享零食」 [cn21_tbfloor_10588234395_153345909828_c1d014855216].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153350893053_e4809cc28b88.jpg",
+      "bytes": 138596,
+      "sha256": "daed650976e5ce5a37cfec9eaaa30f9abbc25571fde1a82310a4a37a3e9a95df",
+      "preview_sha256": "b2a8ea9e370d7b33ff70ebd63fab253fd63f58e84c80c34aae409862f54cc4ec",
+      "thumb_sha256": "15e7c2703a3c91c7c7781efd75f14bbb5cf06acabb651f5a761e0fc301947f17",
+      "original_sha256": "daed650976e5ce5a37cfec9eaaa30f9abbc25571fde1a82310a4a37a3e9a95df",
+      "width": 1200,
+      "height": 807,
+      "preview_bytes": 106228,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦缩成小小一团，头顶飘着一颗心 [cn21_tbfloor_10588234395_153350893053_e4809cc28b88].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153448833349_a79695a4572e.jpg",
+      "bytes": 79424,
+      "sha256": "3d60a3e0a101393badfe3d2538971bbbe50218e3cd7950fa6b41958c920bd707",
+      "preview_sha256": "ac205f6e18dd5df49151dca6d34ccb646e429ea157aae05710adda1719011af9",
+      "thumb_sha256": "cd62a1bb2af124647bf36ea453f0b5efacb5b5931da007ec9122da7f5116fc77",
+      "original_sha256": "3d60a3e0a101393badfe3d2538971bbbe50218e3cd7950fa6b41958c920bd707",
+      "width": 850,
+      "height": 853,
+      "preview_bytes": 64564,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦脸上多了猫须，头上冒出猫耳 [cn21_tbfloor_10588234395_153448833349_a79695a4572e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153483844840_a1d07279a01c.jpg",
+      "bytes": 215468,
+      "sha256": "8a9e7deb31908cfd48eb61643eee978eb13df1d4d4ed941cc24eaab67f4b14a9",
+      "preview_sha256": "62a5b90d5ea823d4e50529174cfabbc86d06419fe792842d0bd4ca4ddf79df81",
+      "thumb_sha256": "3f4dee0887ffd3ec698a58f0851d81249e546ff3bb5da7a9efb0166aceb428fc",
+      "original_sha256": "8a9e7deb31908cfd48eb61643eee978eb13df1d4d4ed941cc24eaab67f4b14a9",
+      "width": 1017,
+      "height": 1000,
+      "preview_bytes": 59682,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/给小睦戴上墨镜，立刻冷静了 [cn21_tbfloor_10588234395_153483844840_a1d07279a01c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10588234395_153547289526_f4c6618861e0.jpg",
+      "bytes": 105280,
+      "sha256": "16a6cf960b8231997e8bdc770514eac065b196d5084a87667a6ab0b0b456f913",
+      "preview_sha256": "1ccb03f3a553be9c1c761e13849096e19b422db9c2d0dd3ee740d07c6fa95921",
+      "thumb_sha256": "ac0e4bb1642c094b13c44e9a0f38c621d948d73c9594e6a0ca565df18c376226",
+      "original_sha256": "16a6cf960b8231997e8bdc770514eac065b196d5084a87667a6ab0b0b456f913",
+      "width": 997,
+      "height": 1000,
+      "preview_bytes": 63798,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦拿着饮料，笑着竖起大拇指 [cn21_tbfloor_10588234395_153547289526_f4c6618861e0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10950583600_153841873412_b60626aa128a.jpg",
+      "bytes": 634776,
+      "sha256": "ec8ddae06805ded2ddeb64e137f9d1e1c064cac9e48e852f75af691da6af8c8d",
+      "preview_sha256": "e2a64bef8303b332d50c99af3be8855622132f156a16da7c0108fc6039574574",
+      "thumb_sha256": "56e40f50099ee727e8e15f721d99374ed33dc746f8de4c02a62e2206e5590efa",
+      "original_sha256": "ec8ddae06805ded2ddeb64e137f9d1e1c064cac9e48e852f75af691da6af8c8d",
+      "width": 847,
+      "height": 1000,
+      "preview_bytes": 47082,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/门外的小睦玩偶正透过猫眼盯着你 [cn21_tbfloor_10950583600_153841873412_b60626aa128a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152041874076_e4f4c761165b.jpg",
+      "bytes": 312985,
+      "sha256": "531b28d8d32057776fa3447ac587a82b084da51d7fe8e124b7761deb3e152478",
+      "preview_sha256": "9fff6a547aa6c8f2c7c439c76e6bbc66912f5067581872cd5635a54e7a9a11ea",
+      "thumb_sha256": "2ec187f0282d776afb7d3bf20fd9ee0428c309a8315c15cfce25c51076a79f03",
+      "original_sha256": "531b28d8d32057776fa3447ac587a82b084da51d7fe8e124b7761deb3e152478",
+      "width": 766,
+      "height": 1000,
+      "preview_bytes": 255758,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦伸手一指，委屈得快哭了 [cn21_tbfloor_9684581464_152041874076_e4f4c761165b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152041951162_6f426178b228.jpg",
+      "bytes": 35961,
+      "sha256": "cfb00a75a9151be9abff7b6940994cd220a63cdf71c5f0a08fb1431250d4c40b",
+      "preview_sha256": "94082b1353a09d73778220e2daf83b13fae5e2995bc8e7159fa210741ae63abc",
+      "thumb_sha256": "ad00cb976f96002b6a146d20bc9b3ca66d136b1f5c0be096e656434a5fb14a4b",
+      "original_sha256": "cfb00a75a9151be9abff7b6940994cd220a63cdf71c5f0a08fb1431250d4c40b",
+      "width": 603,
+      "height": 741,
+      "preview_bytes": 27854,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦的世界变成黑白：「我以后再也不会笑了」 [cn21_tbfloor_9684581464_152041951162_6f426178b228].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152041981641_b2bd6755587c.jpg",
+      "bytes": 685306,
+      "sha256": "45bfbdb085acf6fdfb92abeb962a9ba9d0156177ad0fcb69bc8ed6f9af626c51",
+      "preview_sha256": "8f87b6f18c2b8b4af1fa6a4438af3437682f9057a2e5ca6904638f364703088d",
+      "thumb_sha256": "767b26385059ace296ee7bc75ba12907846dd7f1d5e5471505132306d258fb2d",
+      "original_sha256": "45bfbdb085acf6fdfb92abeb962a9ba9d0156177ad0fcb69bc8ed6f9af626c51",
+      "width": 691,
+      "height": 1000,
+      "preview_bytes": 77642,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦把食指放到嘴边，示意安静 [cn21_tbfloor_9684581464_152041981641_b2bd6755587c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152042040182_c7b51b87a623.jpg",
+      "bytes": 81325,
+      "sha256": "c99002c1c502130c280a9aec99e14ed63904c822e88c94a1bfa1256a559d2229",
+      "preview_sha256": "80190a02771dd8f82146d60f3b275cd69f1016f5c3ff0a7f894934160d8b2187",
+      "thumb_sha256": "08dcef2a40784855753358a4db297fdedda2b0fccaefe75fa34660bccbae4b78",
+      "original_sha256": "c99002c1c502130c280a9aec99e14ed63904c822e88c94a1bfa1256a559d2229",
+      "width": 950,
+      "height": 1000,
+      "preview_bytes": 78704,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦把粉色吉他横在身前，抬手准备开弹 [cn21_tbfloor_9684581464_152042040182_c7b51b87a623].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152042501143_f9147d277613.jpg",
+      "bytes": 281572,
+      "sha256": "c45d5f347af6c81498f0376f2a394c4f13d263a502f9b4ad5f3e67d9c89448b4",
+      "preview_sha256": "2a9a64b82d5187b9878a1ecb947883712b01bf93565e35914d461a03b77de3b2",
+      "thumb_sha256": "b70f48148f78877c000d6bc3e2ae39ceb54432a2df4d05a8252c0b832cf9ee4b",
+      "original_sha256": "c45d5f347af6c81498f0376f2a394c4f13d263a502f9b4ad5f3e67d9c89448b4",
+      "width": 1124,
+      "height": 1000,
+      "preview_bytes": 57824,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦把双手放在头顶，假装长了兔耳朵 [cn21_tbfloor_9684581464_152042501143_f9147d277613].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152042501143_a6dd47bb966a.jpg",
+      "bytes": 65619,
+      "sha256": "18e885e104a363c442b90c68129cb717fa263af99cc8312641b76a603b3e3b41",
+      "preview_sha256": "cfb356225ef5df93ede3688878d9269d98ec01a8acb87f55efe4e603b73a3f07",
+      "thumb_sha256": "54db80dd70fb2c1034fddf26987f883af3f703b8422bd440fe389d92feafb5e8",
+      "original_sha256": "18e885e104a363c442b90c68129cb717fa263af99cc8312641b76a603b3e3b41",
+      "width": 612,
+      "height": 541,
+      "preview_bytes": 24140,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦扁着嘴，眼泪挂在眼角 [cn21_tbfloor_9684581464_152042501143_a6dd47bb966a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152046592240_2f682bb1caa6.jpg",
+      "bytes": 330509,
+      "sha256": "fc297ae15b053e513798340a8df84b390035d41fd86d9ffaafac9bc2f5433fc5",
+      "preview_sha256": "ec5466450eb41deb445cd8dca7c6b0c44a819e61273a9dfffd32534a6e64667d",
+      "thumb_sha256": "3b786c9009a6658658254fd799d0a434129e6d323235a5692ed837d987058cf9",
+      "original_sha256": "fc297ae15b053e513798340a8df84b390035d41fd86d9ffaafac9bc2f5433fc5",
+      "width": 796,
+      "height": 1000,
+      "preview_bytes": 61700,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦抱着膝盖坐好，捧着一杯饮料 [cn21_tbfloor_9684581464_152046592240_2f682bb1caa6].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152049179319_c0968dc464fe.jpg",
+      "bytes": 65881,
+      "sha256": "51063274f9622527288813f90dc42a86792069a0f7107d3f6e89a23329071e94",
+      "preview_sha256": "fa1ad87d9a9ef353a4e971d685c8e5cdefd5bd2af02c8124bd3d4fcf43bd6831",
+      "thumb_sha256": "623888e946be4b932c7a204b44d066ebfe638bbcf004f1b38525010c72eeaeac",
+      "original_sha256": "51063274f9622527288813f90dc42a86792069a0f7107d3f6e89a23329071e94",
+      "width": 720,
+      "height": 541,
+      "preview_bytes": 83676,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦玩偶眼泪汪汪：「委屈睦头」 [cn21_tbfloor_9684581464_152049179319_c0968dc464fe].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10692960680_153901680100_ff21adb75014.jpg",
+      "bytes": 54511,
+      "sha256": "7f3e4eb164d31c37fb0369e5c2b8968e12c3634c08dd81e21459ee5d956e35bb",
+      "preview_sha256": "e1fc6b19d5451901efb4b6dfe27a041b6d810ef3f5a3605166ba4bc9a7f8df53",
+      "thumb_sha256": "3d1ab127b288be981ea042b959fd221e2852c99378245fe80153ac624d88c9cb",
+      "original_sha256": "7f3e4eb164d31c37fb0369e5c2b8968e12c3634c08dd81e21459ee5d956e35bb",
+      "width": 960,
+      "height": 960,
+      "preview_bytes": 45968,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦皱起眉头，眼神变得阴沉 [cn21_tbfloor_10692960680_153901680100_ff21adb75014].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152041886319_89266b78f89a.jpg",
+      "bytes": 412025,
+      "sha256": "bb4d6f3fe4b3f902e06a868860efa66e966677f22eccb6e584d92c56048e3dd6",
+      "preview_sha256": "1c3fdf9a457f4a37ca52c624b7a279ab6f243aa47deba769c69dbb24b4fc1d5f",
+      "thumb_sha256": "897c5f1199c8c12c78443cf2af2de1714036708410bd17f6ea145306a398d00d",
+      "original_sha256": "bb4d6f3fe4b3f902e06a868860efa66e966677f22eccb6e584d92c56048e3dd6",
+      "width": 960,
+      "height": 728,
+      "preview_bytes": 80670,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小祥和小睦戴上猫耳，一个拿玫瑰，一个拿黄瓜 [cn21_tbfloor_9684581464_152041886319_89266b78f89a].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9684581464_152041879479_deceac4a463d.jpg",
+      "bytes": 284389,
+      "sha256": "2a3a70f7726947c4eb76ac85e00607913702f353be044feabe779719bb6de59a",
+      "preview_sha256": "33e9e2dfcb2184bf0ba8919da85c6d81bb6efad3d4db797122692281475c120d",
+      "thumb_sha256": "9d5d9765f2f393c4fd579ebe2821d4aae63b753a1592c897c3f434d03771ef47",
+      "original_sha256": "2a3a70f7726947c4eb76ac85e00607913702f353be044feabe779719bb6de59a",
+      "width": 960,
+      "height": 751,
+      "preview_bytes": 70038,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈扒开小睦的头发，里面住着一群小人 [cn21_tbfloor_9684581464_152041879479_deceac4a463d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11190561984_0.jpg",
+      "bytes": 16853,
+      "sha256": "3bc1989e58df55f466d5733b418a7c776d240b0e52a5b3c0ddad202833528653",
+      "preview_sha256": "bd38d2504e73243c4afd7d7b95f05f05bdf6d91b30bb0694f2e8de73891f77c7",
+      "thumb_sha256": "a13208b07339a5638b495e310448c580ded9dfd479e061d11762471ea7d5d131",
+      "original_sha256": "3bc1989e58df55f466d5733b418a7c776d240b0e52a5b3c0ddad202833528653",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 8130,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈戴上猫耳，握起拳头扮猫爪 [cn21_tbmobile_11190561984_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10693182729_1.jpg",
+      "bytes": 10270,
+      "sha256": "d9fef3f2c24f3c532cbc6794b13a0bd305c40c563f5edb59208a22e109d04530",
+      "preview_sha256": "9199629c09eac83418fa5a33f1326a590cf89b6263ccf6729de3a37a684b9a79",
+      "thumb_sha256": "4fe41ef1e1c3a48b4f5a4ead43f45c2eb3599dbb7e04ebeb1772dad277a7adad",
+      "original_sha256": "d9fef3f2c24f3c532cbc6794b13a0bd305c40c563f5edb59208a22e109d04530",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 12200,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/大小两只乐奈玩偶一起愣住 [cn21_tbmobile_10693182729_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9935573471_1.jpg",
+      "bytes": 73601,
+      "sha256": "45b0a7701fa4a4641bea5db68e07c6f47103ba3f70a61222236f418dfdddc09c",
+      "preview_sha256": "9a1fd0b990d1aedbf8205815c41d433e10ec9f4a8a61e3cc2f5652dfeb5bd4ac",
+      "thumb_sha256": "4892719d808436b80a999a34b577e697097090782c0e417bc874ebf87e29126e",
+      "original_sha256": "45b0a7701fa4a4641bea5db68e07c6f47103ba3f70a61222236f418dfdddc09c",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 18880,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈玩偶抱着吉他，坐在抹茶糖堆里 [cn21_tbmobile_9935573471_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11081138231_154003321995_2.jpg",
+      "bytes": 18683,
+      "sha256": "4ca1db807ce52388c527e9914ae469872550d79c200fd81c2771dfd8c6f396de",
+      "preview_sha256": "6a1a1a91ebe25d73a56585a1b656dd847fee5c33f16d06052a8c9e6b7bef678c",
+      "thumb_sha256": "bb5b489defd6ff4f0e36586888c4e872955f198d8129239208ac44e9cbbaecd5",
+      "original_sha256": "4ca1db807ce52388c527e9914ae469872550d79c200fd81c2771dfd8c6f396de",
+      "width": 320,
+      "height": 320,
+      "preview_bytes": 20518,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈抱着吉他，猫尾巴也跟着翘了起来 [cn21_tbalbum_11081138231_154003321995_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11081138231_154003321995_4.jpg",
+      "bytes": 21704,
+      "sha256": "190cd18c7ac900903a4e02dee8413712b7a8a3fd0917505928b573ad96d98751",
+      "preview_sha256": "a7a91eb4ee9ebc3dc06604c52076da4efd168e515020b5604c37546a13a130fe",
+      "thumb_sha256": "b20d69e4c851da4293f6bd26c8bbff3eace1a78fb723aa97ac650aa04df5115d",
+      "original_sha256": "190cd18c7ac900903a4e02dee8413712b7a8a3fd0917505928b573ad96d98751",
+      "width": 320,
+      "height": 615,
+      "preview_bytes": 20776,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈伸直胳膊，等一个拥抱 [cn21_tbalbum_11081138231_154003321995_4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11081138231_154003320430_7.jpg",
+      "bytes": 15897,
+      "sha256": "13d4a5d1d9d8cfdeb0d2bf8151cd5d9c4aa1690d7fcea129b20c262b5763ee56",
+      "preview_sha256": "95444af4996f41434a9d528162ea31b91df6eae1eea54a568ced0fc39e3bbfe1",
+      "thumb_sha256": "ba19679e0874bd0056a7a0caa61f7b1c8823c27ae00be12cce640ab37677eccc",
+      "original_sha256": "13d4a5d1d9d8cfdeb0d2bf8151cd5d9c4aa1690d7fcea129b20c262b5763ee56",
+      "width": 320,
+      "height": 323,
+      "preview_bytes": 16118,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈自信地竖起食指，指尖闪闪发光 [cn21_tbalbum_11081138231_154003320430_7].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11081138231_154003320430_8.jpg",
+      "bytes": 16052,
+      "sha256": "d9ab72c9fcbbe850b95fe476246af646aa8ae643c1f9610ee94d9b76d5afc0f1",
+      "preview_sha256": "52bea772435164085b72047fa5bfab4cf7f1ad7eee2ddcd3cc667352d7f0cc92",
+      "thumb_sha256": "57536a7aeec19b6bf21ef5e93e64d2ef6f8eaf72652ae324c177f7cf201c8b80",
+      "original_sha256": "d9ab72c9fcbbe850b95fe476246af646aa8ae643c1f9610ee94d9b76d5afc0f1",
+      "width": 320,
+      "height": 323,
+      "preview_bytes": 16458,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈猛地睁大眼睛，头顶蹦出蓝色闪电 [cn21_tbalbum_11081138231_154003320430_8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11081138231_154003320430_9.jpg",
+      "bytes": 16354,
+      "sha256": "65e92a19d16991882a8e0761171539c14ea40075f5935c7df04a696bbece2ebf",
+      "preview_sha256": "e2d931f003505312d79ab33d307618d977caf53896acc96822c9fdb5691457f3",
+      "thumb_sha256": "5f014cf806e51783f37b0f69d8d70be87b1276274ad204a5c7d2ec755348a76b",
+      "original_sha256": "65e92a19d16991882a8e0761171539c14ea40075f5935c7df04a696bbece2ebf",
+      "width": 320,
+      "height": 323,
+      "preview_bytes": 17266,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈攥紧领口，紧张得直发抖 [cn21_tbalbum_11081138231_154003320430_9].jpg"
+      }
+    },
+    {
+      "file": "cn21_fansrc_1393579235a2bf60.jpg",
+      "bytes": 79308,
+      "sha256": "095cb76b1d6a1bd7a251c982e31902346fec93f9497d5798df5ed97bb359f0d3",
+      "preview_sha256": "95bb906dc4798ccc9f8106fa6e22da1693cd67f0e112053cd457b93a13682481",
+      "thumb_sha256": "e9ecb082b557e96c1b65b05b7e41d4f995fbdf2d3c90f34431220460c8198b94",
+      "original_sha256": "095cb76b1d6a1bd7a251c982e31902346fec93f9497d5798df5ed97bb359f0d3",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 47420,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈含着糖果，脸颊鼓起一小块 [cn21_fansrc_1393579235a2bf60].jpg"
+      }
+    },
+    {
+      "file": "cn21_fansrc_9ff1b281280ee002.jpg",
+      "bytes": 68657,
+      "sha256": "390c077c22959fb8c4797c3378b3a1ad465365cd1534c7ee13bb36e3c277fc77",
+      "preview_sha256": "55eb32d300c4e7a0dd19d4b446c988a8f05e2194e428e9525b0e1a8daa966637",
+      "thumb_sha256": "878e7edab39dc9ebf71c8c895cf9cd74413b703d2b6449a47f1c1af4f464fd81",
+      "original_sha256": "390c077c22959fb8c4797c3378b3a1ad465365cd1534c7ee13bb36e3c277fc77",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 39686,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈含着糖果，满足地弯起眼睛 [cn21_fansrc_9ff1b281280ee002].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11205412789_1.jpg",
+      "bytes": 26477,
+      "sha256": "e98f093afb7082421ba2a54c06e57520b759f2ddaa9bc7d6212bb892dbfa979d",
+      "preview_sha256": "2ba8546db8c26824d4acdc8ad13206cf89dea3ef3245013121e4fbad0839354e",
+      "thumb_sha256": "91d3b65cad58807e1abfdcb746213a2d39923b80f2d9e3ee0de33ca57bad1e89",
+      "original_sha256": "e98f093afb7082421ba2a54c06e57520b759f2ddaa9bc7d6212bb892dbfa979d",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 13834,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈在夜色里举起三根手指 [cn21_tbmobile_11205412789_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_11205412789_154152734428_5.jpg",
+      "bytes": 271822,
+      "sha256": "9241aeee68af8a67283f85d9806a6245b42b452aac18f66f3e7cd79f6923c497",
+      "preview_sha256": "095d7aac66dd23443b42ac113265d1d2ac637a83ef17477c221bf9ec16f11602",
+      "thumb_sha256": "c595b417f9b8b3a0bf71976b31a78f872678ff6a65f85f1155c2b41c848d433d",
+      "original_sha256": "9241aeee68af8a67283f85d9806a6245b42b452aac18f66f3e7cd79f6923c497",
+      "width": 800,
+      "height": 800,
+      "preview_bytes": 87938,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈眼睛发直，盯着满桌甜品 [cn21_tbalbum_11205412789_154152734428_5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_8866272698_0.jpg",
+      "bytes": 108428,
+      "sha256": "2720a19e559c4034d37c9260e7ab41175616298094a4987a2ea89238610605b0",
+      "preview_sha256": "fabf0b68dec9c26514b3816d9dedaa1a0f28f542a8ea4192c66f943fa90fa957",
+      "thumb_sha256": "a54c1026d0e58ae89094febd9ea93f6be906de1358ec7a9433694a818f67e2ad",
+      "original_sha256": "2720a19e559c4034d37c9260e7ab41175616298094a4987a2ea89238610605b0",
+      "width": 980,
+      "height": 985,
+      "preview_bytes": 77674,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈把脸埋进胳膊里，趴着发呆 [cn21_tbmobile_8866272698_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11205412789_2.jpg",
+      "bytes": 43672,
+      "sha256": "e14a9b63610bb6268ffc0eb51deafd3348ceaf45ee1c3f519d10a01a37a9fa73",
+      "preview_sha256": "4b20d8e9f68ed510bc6a2ea9a41964368f70f2a13a058f6522868e4423910e8d",
+      "thumb_sha256": "88612011d55c740d20d746aee800545a2238b7e6e7897e8fef9fbf8f9e5ab5dd",
+      "original_sha256": "e14a9b63610bb6268ffc0eb51deafd3348ceaf45ee1c3f519d10a01a37a9fa73",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 12194,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈举起剪刀手，立希从背后把她抱住 [cn21_tbmobile_11205412789_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9914310390_0.jpg",
+      "bytes": 68453,
+      "sha256": "f9713e56e01d255e5a4066e8c8e4ca88efac6e5fbe193fc5bfd4057fa939a458",
+      "preview_sha256": "51bc43ee610ebfb6a812deb1778ca0ac2fef2843df92078e9818f09866a73cae",
+      "thumb_sha256": "41f9c4b0dc32fe19874e56836af128f437f5762f0ffba41597071c0fee6f6957",
+      "original_sha256": "f9713e56e01d255e5a4066e8c8e4ca88efac6e5fbe193fc5bfd4057fa939a458",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 16826,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/立希摸摸头，乐奈的头发全被揉乱了 [cn21_tbmobile_9914310390_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9914310390_2.jpg",
+      "bytes": 53475,
+      "sha256": "a6540a7a8bbe0fb9ec9a02342b9888b56c3d46b6a912a4f17d3e6c4dd0e3d5a4",
+      "preview_sha256": "ed9f9da7fd0d652a0d3444bffa4eaf1c72f052b50927e82af08af2fc4fd23b5e",
+      "thumb_sha256": "c5b279e66640fa3985426a87b85064bc6e0b7286d11bc047aadcc29e0736fc33",
+      "original_sha256": "a6540a7a8bbe0fb9ec9a02342b9888b56c3d46b6a912a4f17d3e6c4dd0e3d5a4",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 13250,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈一把抱住立希：「喵喵」 [cn21_tbmobile_9914310390_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9939723707_0.jpg",
+      "bytes": 39496,
+      "sha256": "df1e29c83e97c39d19743aab6fe8877df86b927a04c5ee7c51839bb1d06c1809",
+      "preview_sha256": "a1706d640222af15979001b6f39f1a5038e30216590000609914d285b3d7dcc9",
+      "thumb_sha256": "4b7bfb680d3171cd37e168827dfc1a3fa708be9d1d83f5165183a632a49deb7f",
+      "original_sha256": "df1e29c83e97c39d19743aab6fe8877df86b927a04c5ee7c51839bb1d06c1809",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 8534,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/乐奈趴在桌上，给立希端来一杯抹茶芭菲 [cn21_tbmobile_9939723707_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_9935573471_152477250982_4.jpg",
+      "bytes": 19616,
+      "sha256": "f1b3bc7b2585be01253df64bf9c3c4880c13d3bbb3e420027b504e77f0d264ef",
+      "preview_sha256": "019ede3d8ee616483d853402c080404618e1ce21d48db098cad16c96cf4513a8",
+      "thumb_sha256": "34ef7c9515a25ddfda5e6cb04886ab71ce64af8a8c02ff3faec7fb15aab6de7b",
+      "original_sha256": "f1b3bc7b2585be01253df64bf9c3c4880c13d3bbb3e420027b504e77f0d264ef",
+      "width": 320,
+      "height": 245,
+      "preview_bytes": 19492,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小睦托着腮，看乐奈举起一杯抹茶芭菲 [cn21_tbalbum_9935573471_152477250982_4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151906064352_16216d4c8abe.jpg",
+      "bytes": 364086,
+      "sha256": "a69b82ab69705ac122bcd10d1b3ffdefb7561d570bf5f1bf316905cff8369bd2",
+      "preview_sha256": "5edb7314d70fa83ccb74342b86c05a33963fd155c48e7e50aa1a150f02b85c9e",
+      "thumb_sha256": "96add278cc57a618a46ac2d6ad51323c66f1f1deec7e01e81095a4bc3668d7fc",
+      "original_sha256": "a69b82ab69705ac122bcd10d1b3ffdefb7561d570bf5f1bf316905cff8369bd2",
+      "width": 960,
+      "height": 949,
+      "preview_bytes": 69156,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世朝你眨眼，身子微微前倾 [cn21_tbfloor_9619984568_151906064352_16216d4c8abe].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151906227172_1e53b924e963.jpg",
+      "bytes": 108726,
+      "sha256": "3618585ecf6c39ede73616083057c869b0591409aa2a8252df3dacdb6cdb4fd8",
+      "preview_sha256": "459e369519e7807cf1880eb5780a294b6410cd5ee1e710a134b77a834159ea4b",
+      "thumb_sha256": "11f038fbe0e250812d9b31b5bb35da94523b4b53f190310afabd0e25a9f3c42a",
+      "original_sha256": "3618585ecf6c39ede73616083057c869b0591409aa2a8252df3dacdb6cdb4fd8",
+      "width": 720,
+      "height": 937,
+      "preview_bytes": 35140,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世玩偶从墙边露出一只眼睛 [cn21_tbfloor_9619984568_151906227172_1e53b924e963].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151906227172_3a4a8b8d41dc.jpg",
+      "bytes": 247010,
+      "sha256": "8a2358a854cc488016579b616a3a73417e17a9500bed24bda9c6e8105e9a037b",
+      "preview_sha256": "f7f8d01e739b7c7719e2a760fe6f0c0de7153125512e852fc285866bd28df83d",
+      "thumb_sha256": "5ed2d545be2c6d8096321b153fa1ee760ccaa2080a6b2b7bc752cf5e046b7ca9",
+      "original_sha256": "8a2358a854cc488016579b616a3a73417e17a9500bed24bda9c6e8105e9a037b",
+      "width": 1079,
+      "height": 1000,
+      "preview_bytes": 71190,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世皱着眉头：「怎么这样」 [cn21_tbfloor_9619984568_151906227172_3a4a8b8d41dc].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151908551949_734f7fcb43bd.jpg",
+      "bytes": 133025,
+      "sha256": "01b97cad39a7c59200f8efd5524f0d68569db89806935a4ad53d7c29000234b3",
+      "preview_sha256": "0eb433eae7dd96d7d6ea98009e4a1c82f718542ba5a423ed38bfe8459dc2ff45",
+      "thumb_sha256": "3228a25591317d64ab2f64053bed14337f8493ccafa21775766bdd3c8268a294",
+      "original_sha256": "01b97cad39a7c59200f8efd5524f0d68569db89806935a4ad53d7c29000234b3",
+      "width": 822,
+      "height": 720,
+      "preview_bytes": 65990,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世笑着说「一点都不好呢」 [cn21_tbfloor_9619984568_151908551949_734f7fcb43bd].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151908551949_dc9e6ad3b1f0.jpg",
+      "bytes": 115376,
+      "sha256": "6a8424d7fb94c2666d37e5140e8a34313d1ecdcd1269db9a486d4aef9cc09f64",
+      "preview_sha256": "6d21561b581f8aa96f8c95fe069c32deafb8303091bdc3b6bb8ad7d2c9315e9c",
+      "thumb_sha256": "36f48417e9326e0f97a2a45bf05945c4281054520375a981002bd87a8c4c7fb7",
+      "original_sha256": "6a8424d7fb94c2666d37e5140e8a34313d1ecdcd1269db9a486d4aef9cc09f64",
+      "width": 1200,
+      "height": 832,
+      "preview_bytes": 48114,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世玩偶嘴角往下撇，有点委屈 [cn21_tbfloor_9619984568_151908551949_dc9e6ad3b1f0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151908551949_edb4faeb85dd.jpg",
+      "bytes": 16384,
+      "sha256": "6924eac684f465f57a9201d430ab6e966075c1e73d518a7835faaf562939e018",
+      "preview_sha256": "67214bf7fd1461a9607d43d8d21eecf9846d98e6487945dd79be9c4244fca2ed",
+      "thumb_sha256": "e0d1d506d456093248a0ba9c6cd168057338241769ad9706918a4d51434174d3",
+      "original_sha256": "6924eac684f465f57a9201d430ab6e966075c1e73d518a7835faaf562939e018",
+      "width": 170,
+      "height": 204,
+      "preview_bytes": 9296,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世板着脸竖起大拇指 [cn21_tbfloor_9619984568_151908551949_edb4faeb85dd].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151910662722_2d41a47326b5.jpg",
+      "bytes": 765346,
+      "sha256": "6b3c03f731b64f71b4ea5bf5f10ea6168d26087aa834133dd1d674f81b664cb7",
+      "preview_sha256": "0a5f5e4a29f2a55cfae4a4fae6cb04d90dd012c8a463e631dee31691e956cb1a",
+      "thumb_sha256": "05934a67ddd520a141ee4bac535a8442085864b1f461de6a81980c7af68908a3",
+      "original_sha256": "6b3c03f731b64f71b4ea5bf5f10ea6168d26087aa834133dd1d674f81b664cb7",
+      "width": 1200,
+      "height": 978,
+      "preview_bytes": 61006,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世仰着头大哭，眼泪沿着下巴往下淌 [cn21_tbfloor_9619984568_151910662722_2d41a47326b5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151915677531_22625dc28fbc.jpg",
+      "bytes": 56879,
+      "sha256": "fd04710d14dc128559a87778bb0d5bab4c49601c1bcb8cef11ed32568bba3321",
+      "preview_sha256": "bd11dd8756257b631f5aafaf8622f99cfe1ef600a9d268c0e0247a2ccc7fd7a1",
+      "thumb_sha256": "9694d0930b853f5da5ec1f56286e7f626d006c8059cda6cf7f44606bf42e5ac4",
+      "original_sha256": "fd04710d14dc128559a87778bb0d5bab4c49601c1bcb8cef11ed32568bba3321",
+      "width": 464,
+      "height": 428,
+      "preview_bytes": 22884,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世双手扒着边缘，紧张得眼神发直 [cn21_tbfloor_9619984568_151915677531_22625dc28fbc].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9619984568_151917262631_dbd6e09dd160.jpg",
+      "bytes": 209012,
+      "sha256": "0fe45d37ac74d6dc3fd15f25b6190d33246843fa01bc10c03f04d00cb4df8d2d",
+      "preview_sha256": "54843b6929951d3112b33a51de9b94e8b9b3a05cc77dc6677be24628c75f304f",
+      "thumb_sha256": "8377a197a32c42e6b31cf12777d18f99e28358b76b7dbe897b598b18e0d134f1",
+      "original_sha256": "0fe45d37ac74d6dc3fd15f25b6190d33246843fa01bc10c03f04d00cb4df8d2d",
+      "width": 1200,
+      "height": 746,
+      "preview_bytes": 21524,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世在黑暗中双手抱头尖叫 [cn21_tbfloor_9619984568_151917262631_dbd6e09dd160].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607701153_151881194929_052c006bedc7.jpg",
+      "bytes": 108902,
+      "sha256": "9c272fc6732931c87d8cae28aac8636aa62c26d8797302c29f15121301085516",
+      "preview_sha256": "a5080b919edc24462176acf08e782133b8b457ea720e2183ed8c56a033172245",
+      "thumb_sha256": "3003f6b4ddda3c5b5ec4734250a2b6de82e259c41212e52a58c3e0b1b5f6566a",
+      "original_sha256": "9c272fc6732931c87d8cae28aac8636aa62c26d8797302c29f15121301085516",
+      "width": 300,
+      "height": 597,
+      "preview_bytes": 27908,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世一抬头，吓得眼睛都白了 [cn21_tbfloor_9607701153_151881194929_052c006bedc7].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607701153_151881197179_12c37e21cb10.jpg",
+      "bytes": 115925,
+      "sha256": "ec19daabee3d1892dca6c71650c91bbe118a7812828d17d12dace1d31c425058",
+      "preview_sha256": "db8d64b29ba120da3c2618e56c22762cfb49893118e93c459d52415225625bf3",
+      "thumb_sha256": "0e241339c6cee16dffbab4d20587fc348b43cbe25d61a6c1fb8b9c786b9f4ed8",
+      "original_sha256": "ec19daabee3d1892dca6c71650c91bbe118a7812828d17d12dace1d31c425058",
+      "width": 439,
+      "height": 396,
+      "preview_bytes": 33320,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世抬手遮住阳光：「天气真好」 [cn21_tbfloor_9607701153_151881197179_12c37e21cb10].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9607701153_151881197179_12f4de3b1743.jpg",
+      "bytes": 106129,
+      "sha256": "f0830af5e575dfafb18f81597bb69a3994dc93b328dc3e7e58d5ccfca4486061",
+      "preview_sha256": "1d969e14e9e6840708929dcabd976ffc05f4c8cc9636fa46358c0f41af6c9d28",
+      "thumb_sha256": "e63bca58a5dd927e870f93adab7df31d199428cb7bae5560ac08028034ce30cb",
+      "original_sha256": "f0830af5e575dfafb18f81597bb69a3994dc93b328dc3e7e58d5ccfca4486061",
+      "width": 381,
+      "height": 428,
+      "preview_bytes": 29400,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世满头问号，不知道该怎么接话 [cn21_tbfloor_9607701153_151881197179_12f4de3b1743].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152145849276_a2b64a7e43c5.jpg",
+      "bytes": 103882,
+      "sha256": "2606f4154bb931476d1ff2fb1f9933693ca4ac0f566d229a46a8dbcd8deb5385",
+      "preview_sha256": "3d092481bc3144c1c45d45b006e7429114dbf38a39404801260fbcbbe8da4d6c",
+      "thumb_sha256": "d119a314721734549cf972609c7054ad19e154420750b0aec6d3cbf537d319cf",
+      "original_sha256": "2606f4154bb931476d1ff2fb1f9933693ca4ac0f566d229a46a8dbcd8deb5385",
+      "width": 441,
+      "height": 371,
+      "preview_bytes": 22354,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世闭眼叉腰，神气十足 [cn21_tbfloor_9739433147_152145849276_a2b64a7e43c5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152145849911_29683a66077d.jpg",
+      "bytes": 48164,
+      "sha256": "bac3b15247d9cbabfdab3d3f75fc64cf7789cb51b1eb0d4d2f821baefe93d13e",
+      "preview_sha256": "bb84a46cc4472778f4a42b3e5f2f2fa1b0ea381b7a5610be87934fd45f4c6f45",
+      "thumb_sha256": "1cfad2a1e79eb7db63dc21c5caea4a3007d44cd68021af429e394ee92371acfe",
+      "original_sha256": "bac3b15247d9cbabfdab3d3f75fc64cf7789cb51b1eb0d4d2f821baefe93d13e",
+      "width": 262,
+      "height": 310,
+      "preview_bytes": 12468,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世端端正正坐在中间，表情已经放空 [cn21_tbfloor_9739433147_152145849911_29683a66077d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146412457_d7002686b7cf.jpg",
+      "bytes": 62221,
+      "sha256": "4985d8d571e7c283d155f2d2f43547db0d23f29e5be3e0a105551bca4ce9ae36",
+      "preview_sha256": "2dcec22ec8b2af1bfbbf366d93d0252ed16665690ec86ba3e1c27b74d5242939",
+      "thumb_sha256": "62ccdb83d4cacd21763ffe761db011a0b41b258790aedfb63880483ee0f1195b",
+      "original_sha256": "4985d8d571e7c283d155f2d2f43547db0d23f29e5be3e0a105551bca4ce9ae36",
+      "width": 960,
+      "height": 720,
+      "preview_bytes": 56672,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世玩偶的脸被红光照亮了 [cn21_tbfloor_9739433147_152146412457_d7002686b7cf].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146726831_91cf854ec6c6.jpg",
+      "bytes": 296549,
+      "sha256": "083d9b0138943a31c111bb4013a8a2b755351172dc1efa44ba8baa37bc175b9d",
+      "preview_sha256": "5561a5c78a461b18259f6c17f7a83722b9af1fed4be7cafbaaff3214a1e108a5",
+      "thumb_sha256": "9487f83afaac9a62a4ffed0f848890dfe711a4a384710b865abd5cf690863c77",
+      "original_sha256": "083d9b0138943a31c111bb4013a8a2b755351172dc1efa44ba8baa37bc175b9d",
+      "width": 654,
+      "height": 832,
+      "preview_bytes": 59244,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世玩偶套进一只写着「汤」的黄色袋子 [cn21_tbfloor_9739433147_152146726831_91cf854ec6c6].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146803112_aa928cc7a9b2.jpg",
+      "bytes": 67212,
+      "sha256": "98c94071ba95c3eb5a905436636fa5b74fa2dc4ed07b6d14dbe6e49939b36fd3",
+      "preview_sha256": "6e00f74b3139e3c13af524bb4b3382ec29bba09f3808d4c91ab8758bde7db418",
+      "thumb_sha256": "66a2cc5bde1aaf25753af99db6874fda9b8972364964520b486d9709cca6a6a7",
+      "original_sha256": "98c94071ba95c3eb5a905436636fa5b74fa2dc4ed07b6d14dbe6e49939b36fd3",
+      "width": 336,
+      "height": 357,
+      "preview_bytes": 21438,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世：「我当时就忍不住大笑起来」 [cn21_tbfloor_9739433147_152146803112_aa928cc7a9b2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146808012_a946d6ac192b.jpg",
+      "bytes": 517908,
+      "sha256": "4ce87dd6613db1cd1ccc0ac18760def6c55c2ec6077b2c44e84c122355e214ea",
+      "preview_sha256": "0aeb36e323b5da2ee561b3f359bc6915a0803c775ef7fc4fb62343304ad464ca",
+      "thumb_sha256": "a5a4378150ac2f24f4b58b6b3b0fd6b822e2555b40a126a37c7acf15d0c4e554",
+      "original_sha256": "4ce87dd6613db1cd1ccc0ac18760def6c55c2ec6077b2c44e84c122355e214ea",
+      "width": 833,
+      "height": 1000,
+      "preview_bytes": 63880,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世头顶扣着一只黄色小桶 [cn21_tbfloor_9739433147_152146808012_a946d6ac192b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152156113325_402083e2ee0d.jpg",
+      "bytes": 242513,
+      "sha256": "2afa7eea29f4efa24e8e633505aaf4588c45eccacc517fd16e3a06cf68301f12",
+      "preview_sha256": "62009092a018a5612f9b8b704017c0718f2044900566e51124ee74ea26eb7385",
+      "thumb_sha256": "7aa621d336c5f1e81f52c3679e840ca89899b087f6faa81029a3061dcd33a468",
+      "original_sha256": "2afa7eea29f4efa24e8e633505aaf4588c45eccacc517fd16e3a06cf68301f12",
+      "width": 652,
+      "height": 616,
+      "preview_bytes": 52044,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世玩偶从薯片袋里探出脑袋 [cn21_tbfloor_9739433147_152156113325_402083e2ee0d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152160608441_50acdfdbaa3e.jpg",
+      "bytes": 158435,
+      "sha256": "8490c61a1350fbe6ce5ea87891ed5530d0aa32b1501e284385872b3bf31daebe",
+      "preview_sha256": "8f1760387f5446c55556e57b4ca3925728db47527d45fe35abc913ed066cebf1",
+      "thumb_sha256": "88952b0010eba7983e6263d9022a4d1bdc954e9dbbd40bd639e4719451182b8b",
+      "original_sha256": "8490c61a1350fbe6ce5ea87891ed5530d0aa32b1501e284385872b3bf31daebe",
+      "width": 516,
+      "height": 696,
+      "preview_bytes": 23448,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世举起大锤，眼睛冒出蓝光 [cn21_tbfloor_9739433147_152160608441_50acdfdbaa3e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152160608975_2cf3fe021b41.jpg",
+      "bytes": 663455,
+      "sha256": "b6ab1d0c7ba662e90493b46874ee247b39a557632192f9d135403606f6fe3e95",
+      "preview_sha256": "23a06652f430bf8671993c5286f71003b79d5073f70cac9d04c2d1fa9e073bae",
+      "thumb_sha256": "1ec7fc48eabe3bb39fb5a36457691936e551068bc9465fe9bc2a82ee2f5d9a43",
+      "original_sha256": "b6ab1d0c7ba662e90493b46874ee247b39a557632192f9d135403606f6fe3e95",
+      "width": 1200,
+      "height": 675,
+      "preview_bytes": 126772,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世吹响喇叭：「早上好」 [cn21_tbfloor_9739433147_152160608975_2cf3fe021b41].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146103901_e08a8afac06c.jpg",
+      "bytes": 57280,
+      "sha256": "b21b7502da6b376edbfc07553cd38d42d29907cf7b3d8cb406aece711a7b17f7",
+      "preview_sha256": "8f6baf25d17a1f6009be6eac574850c4e68c3d36ccc1bc4a362100f30aea0a06",
+      "thumb_sha256": "81452d20e4e201bcedbbaab1913cabc83dc833821ac8e873b26cf6e50dbb360f",
+      "original_sha256": "b21b7502da6b376edbfc07553cd38d42d29907cf7b3d8cb406aece711a7b17f7",
+      "width": 720,
+      "height": 794,
+      "preview_bytes": 65220,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爱音抱着爽世玩偶，笑得眼睛都闭起来了 [cn21_tbfloor_9739433147_152146103901_e08a8afac06c].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146607155_0e4eb1c7e873.jpg",
+      "bytes": 335884,
+      "sha256": "88caddf3be877c5a72b35af2475aa9744a5ce09662bf31d26094fc92bc5e1f17",
+      "preview_sha256": "589d5c128985ed459ad9b4401e6ae037828c811090ab4cb45e258f2bfaf21b0a",
+      "thumb_sha256": "e790f7af5ecf2b1eb5fbccf158d52d92f96c5e58b55b375f3bbd9b7279c2e08b",
+      "original_sha256": "88caddf3be877c5a72b35af2475aa9744a5ce09662bf31d26094fc92bc5e1f17",
+      "width": 782,
+      "height": 1000,
+      "preview_bytes": 64332,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世沉默地盯着怀里的爱音玩偶 [cn21_tbfloor_9739433147_152146607155_0e4eb1c7e873].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146752917_e13e7b829d18.jpg",
+      "bytes": 491100,
+      "sha256": "927a2e14eb7dca88bfe0520012fdfdabc13560d615622264e1dabff58d7e7abe",
+      "preview_sha256": "8af69a6b0ac8740f84f6fdf99838f6d064e581788313927fcf690a54b35a6cdb",
+      "thumb_sha256": "718903ee01939038a6b44330c87fbdb58a24557add1081f8402667ac491cbaf4",
+      "original_sha256": "927a2e14eb7dca88bfe0520012fdfdabc13560d615622264e1dabff58d7e7abe",
+      "width": 923,
+      "height": 1000,
+      "preview_bytes": 59632,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世举牌：「千早爱音，不守夫道」 [cn21_tbfloor_9739433147_152146752917_e13e7b829d18].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146752917_602a6be028e2.jpg",
+      "bytes": 329382,
+      "sha256": "7294edf5df300862d03c8d6668e83bc8f37ff7160cd0adc24a7b85a0036b83e3",
+      "preview_sha256": "c641d21c7e87872f3818b3d088140ac85e9e39f0a1b049d14860fb423752a912",
+      "thumb_sha256": "70731ea93f6c8736e961dadd5060498f5b8321481431140f0d74db27f135d550",
+      "original_sha256": "7294edf5df300862d03c8d6668e83bc8f37ff7160cd0adc24a7b85a0036b83e3",
+      "width": 923,
+      "height": 1000,
+      "preview_bytes": 47222,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爱音也举起了牌子：「长崎素世，抛夫弃子」 [cn21_tbfloor_9739433147_152146752917_602a6be028e2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146753861_25a58df39730.jpg",
+      "bytes": 662362,
+      "sha256": "d5fb2913889d80e6ac94cfdd6cddebdab9ecf276c40718ba2c113f524e98160b",
+      "preview_sha256": "bc3396d7cdba353da24f6cec78df5ba36ec2b72921a08bc799a6e3fe0a9c477d",
+      "thumb_sha256": "d1a5a36b8fe865cbb07d3ecb6305c0ff4cd318f5dcc7a590f1637249541cb908",
+      "original_sha256": "d5fb2913889d80e6ac94cfdd6cddebdab9ecf276c40718ba2c113f524e98160b",
+      "width": 1047,
+      "height": 1000,
+      "preview_bytes": 61356,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爱音和爽世拼成同一张脸 [cn21_tbfloor_9739433147_152146753861_25a58df39730].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9739433147_152146805102_00d238b33cba.jpg",
+      "bytes": 91900,
+      "sha256": "fa036e7b1f826e8f6da9a25a23fd659aea788e71a949f61a83d3be13d1b1b6b3",
+      "preview_sha256": "c361bf3442d5f881b2f8c06ffcf5fc672ad70bdf97987d0f28326e8ef1a3bb9b",
+      "thumb_sha256": "7a1dfbc2e2d8b35a10863c4009df14315da3792d751d60b593f407a9c8df4013",
+      "original_sha256": "fa036e7b1f826e8f6da9a25a23fd659aea788e71a949f61a83d3be13d1b1b6b3",
+      "width": 422,
+      "height": 458,
+      "preview_bytes": 36392,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/爽世捏着爱音玩偶：「你骂谁爱音推呢」 [cn21_tbfloor_9739433147_152146805102_00d238b33cba].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11151902655_0.png",
+      "bytes": 76011,
+      "sha256": "2184500e43929390869efa6a95256c14681162a504ab7a5443ccd49e6d061bcb",
+      "preview_sha256": "2c84aac706f283767d0a373cbe0bb5695d246ecfd26c102c1f058884c7ed4aad",
+      "thumb_sha256": "dbf41511f3e33e0b87300cf64510eddafbfab3b1ad1f3e9983db5c867a98667b",
+      "original_sha256": "2184500e43929390869efa6a95256c14681162a504ab7a5443ccd49e6d061bcb",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 20090,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/香澄把拳头伸到镜头前 [cn21_tbmobile_11151902655_0].png"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11151902655_1.jpg",
+      "bytes": 10213,
+      "sha256": "3b892391e56ba415aa1fcb8e9b6d713dd4bf171b2f09baec77d98ef556932cb8",
+      "preview_sha256": "faf1c07a84e1e9caa711544b915c5a34a8c29cf8292f557c28a0b5171470a5c8",
+      "thumb_sha256": "fea6df259a7e062ecf717e4bbcec29986c304879a6e5dccaa99ca040dcdefcb6",
+      "original_sha256": "3b892391e56ba415aa1fcb8e9b6d713dd4bf171b2f09baec77d98ef556932cb8",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 11098,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/香澄闭着眼，笑得两边脸颊都红了 [cn21_tbmobile_11151902655_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10661774336_1.jpg",
+      "bytes": 9025,
+      "sha256": "632cba4dffaa605130414b007cf2321c0cc7b15dc6aee11d8abe90618b080e21",
+      "preview_sha256": "46316589f4eb486bda3f4023f2e445b9fede840811154d758b1b61e285c6b5a7",
+      "thumb_sha256": "842d50342007bce1d3e79363974ddd71cada6bb9291f838199722d4cc389a195",
+      "original_sha256": "632cba4dffaa605130414b007cf2321c0cc7b15dc6aee11d8abe90618b080e21",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 5974,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯歪着头，头顶翘起两根小呆毛 [cn21_tbmobile_10661774336_1].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_10661774336_2.jpg",
+      "bytes": 15158,
+      "sha256": "c6b90b1b874a0db0fe9015473db10c69e0e7dc725d49ceda5c3a7042a1c27af4",
+      "preview_sha256": "f9d446b4d73b63cf62babd4aa52853caf0ed1aa38ee5a38b0533f666547a2f47",
+      "thumb_sha256": "d4800916f7b96d80908e02c622f02625753c4eeea38ad28384c4a928b15c7f81",
+      "original_sha256": "c6b90b1b874a0db0fe9015473db10c69e0e7dc725d49ceda5c3a7042a1c27af4",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 10676,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯默默举起手，眼神充满疑惑 [cn21_tbmobile_10661774336_2].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10661774336_153447402308_8.jpg",
+      "bytes": 9179,
+      "sha256": "4f6be83004224be5d570ddd139905a1cd6af209152653980cb79b4688d19eed0",
+      "preview_sha256": "df93d096469fb2b48198a3ed462741dc5f3aefe03c302c51f62f956280883078",
+      "thumb_sha256": "04800bf7de552e9332f4dba75a201fd7d96eb344042f195177144e538da7b8ed",
+      "original_sha256": "4f6be83004224be5d570ddd139905a1cd6af209152653980cb79b4688d19eed0",
+      "width": 150,
+      "height": 275,
+      "preview_bytes": 8808,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯突然回头，吓得两眼发白 [cn21_tbalbum_10661774336_153447402308_8].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10661774336_153447402308_9.jpg",
+      "bytes": 15133,
+      "sha256": "1ea322c02639408fd1b4a2cc59b9d0e6f41cebad564634be61744ee716e56d5e",
+      "preview_sha256": "2fd0b61ffb1c8c04280b45a13953bfb24a0e75483205b2ddb8c630fbc67638a9",
+      "thumb_sha256": "8df900540bc7643958fdfdbd990407e437817cfabcd00e20f128baa464e44c42",
+      "original_sha256": "1ea322c02639408fd1b4a2cc59b9d0e6f41cebad564634be61744ee716e56d5e",
+      "width": 219,
+      "height": 415,
+      "preview_bytes": 13554,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯回过头：「我都忘了」 [cn21_tbalbum_10661774336_153447402308_9].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_11053380533_0.jpg",
+      "bytes": 54155,
+      "sha256": "992f8eea36becff50305b1b45368c354496a0ebbaee68a8e05dc0e96e9d36072",
+      "preview_sha256": "6f0c475e8b5699b1407b9b732e1ce63c194925982d5efe5b6da2e8bb7e2bd15c",
+      "thumb_sha256": "397cbb913457d065da7341c51f3726dfa25421e36782d9e5efbc9ba4b8b14eb0",
+      "original_sha256": "992f8eea36becff50305b1b45368c354496a0ebbaee68a8e05dc0e96e9d36072",
+      "width": 838,
+      "height": 942,
+      "preview_bytes": 56588,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯的脸上浮出一片阴影，笑得有点可怕 [cn21_tbmobile_11053380533_0].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10966444587_153863030991_5fa679d8aa07.jpg",
+      "bytes": 34871,
+      "sha256": "909de9716de745e9162dd885504ec2713f4d06ed4bc19fac961480d6bf668d14",
+      "preview_sha256": "5d8cfd05f6e7b711a21e6cebcb2eb1ef034facc63758cfd174900f16491c4061",
+      "thumb_sha256": "39f97aa8fcdd6b770c26cd36c0d3c4384c3b0a2e6619fdbd5316d007a0e29f05",
+      "original_sha256": "909de9716de745e9162dd885504ec2713f4d06ed4bc19fac961480d6bf668d14",
+      "width": 381,
+      "height": 475,
+      "preview_bytes": 13966,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯守着汉堡和薯条：「干嘛……」 [cn21_tbfloor_10966444587_153863030991_5fa679d8aa07].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10966444587_153865456398_eb3a4878d4ed.jpg",
+      "bytes": 429143,
+      "sha256": "d1e4e49fe7023b238a7366ed1fad18870ab2a63f8a646fc7ee796cac5c22ee4b",
+      "preview_sha256": "d7b528dde9c572874707ef037a20ed74e23aad15d7d742c6e999fc94363c9e3f",
+      "thumb_sha256": "0bf6b6658ad7b2d4333d9bbef98eb3bd8fa94f13b7e5eb69c96ec5347d0bb7a6",
+      "original_sha256": "d1e4e49fe7023b238a7366ed1fad18870ab2a63f8a646fc7ee796cac5c22ee4b",
+      "width": 691,
+      "height": 1000,
+      "preview_bytes": 116998,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小灯把整个人裹进了蓝色外套 [cn21_tbfloor_10966444587_153865456398_eb3a4878d4ed].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbalbum_10661774336_153447432185_4.jpg",
+      "bytes": 20188,
+      "sha256": "46bb37b7cc3e83d8345048a024528e02dba41e2eeee5605a5880baeb30930bcb",
+      "preview_sha256": "69c5325a0856b6b86a1e81377061b468b16800ba8ac14135af45238041f794d5",
+      "thumb_sha256": "e980e722ccfbc8b75e14449f423e40523786c3e7b5c091fbcf76622ed7627fbe",
+      "original_sha256": "46bb37b7cc3e83d8345048a024528e02dba41e2eeee5605a5880baeb30930bcb",
+      "width": 320,
+      "height": 210,
+      "preview_bytes": 19984,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/立希和小灯一起回头，中间炸开一朵小花 [cn21_tbalbum_10661774336_153447432185_4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9732348643_1.png",
+      "bytes": 51366,
+      "sha256": "e5716733efa66b5f1384984ebf933449c3919736b3c4c14822943211f7b7eeb9",
+      "preview_sha256": "a74891f0e1660e2287fd59f63baec2efb0a583617714251ff8764b4d9ae048b0",
+      "thumb_sha256": "de881e29e1d5bcf913fa6fbccee61139816775bd9a61a59aed6f8ee5d25c8613",
+      "original_sha256": "e5716733efa66b5f1384984ebf933449c3919736b3c4c14822943211f7b7eeb9",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 10660,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小兰气红了脸，咬紧两排大白牙 [cn21_tbmobile_9732348643_1].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_6640239343_131872598378_85a97543ab5d.jpg",
+      "bytes": 59552,
+      "sha256": "5a32f99a3fdb45e5287f08dbca72e8c5657580b6744ad3c43a038fd277c2ed71",
+      "preview_sha256": "6326188dc19d32e0093f6af55f0f586a18756e2ab734a6cd1b6a9fee8321ffa2",
+      "thumb_sha256": "38e9d0608f1d426ef1468ae016a9b10a28e1b3ac36163a4d87c82a0c12e4beeb",
+      "original_sha256": "5a32f99a3fdb45e5287f08dbca72e8c5657580b6744ad3c43a038fd277c2ed71",
+      "width": 213,
+      "height": 318,
+      "preview_bytes": 11930,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/小兰抱起胳膊，皱起眉头 [cn21_tbfloor_6640239343_131872598378_85a97543ab5d].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbmobile_9732348643_0.png",
+      "bytes": 63947,
+      "sha256": "8f25481c1f2360f896d60d940ad9d6eb1b5aaf1a34d58254df73b36244a2cd9c",
+      "preview_sha256": "56f19bed0eb5f649536f792b807fa3b650f4f3ed03b437da5543200ac02f73db",
+      "thumb_sha256": "561e315bf36f9097126e16c56b3ac70a4fb6057528a8bea95d8a9dfa91bfb6a6",
+      "original_sha256": "8f25481c1f2360f896d60d940ad9d6eb1b5aaf1a34d58254df73b36244a2cd9c",
+      "width": 210,
+      "height": 210,
+      "preview_bytes": 13618,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/摩卡抱紧菠萝包，笑得眼睛都没了 [cn21_tbmobile_9732348643_0].png"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9769886623_152203641802_9563caab7cd6.jpg",
+      "bytes": 406518,
+      "sha256": "a118c1b5a32c0073b34e2d68ff6ddbbe49a18f0cacdf54d44bb7fa662ee9d230",
+      "preview_sha256": "00fe0ac8cc9d416ab412d63276c8d93e10c7381ace0d0fb3b4170469c69c5e9e",
+      "thumb_sha256": "5cfbdf43c41450a927afbedf8a6b24142561169a135f64755130b38ad31a767c",
+      "original_sha256": "a118c1b5a32c0073b34e2d68ff6ddbbe49a18f0cacdf54d44bb7fa662ee9d230",
+      "width": 922,
+      "height": 922,
+      "preview_bytes": 61712,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/摩卡竖起一根手指，眼前一亮 [cn21_tbfloor_9769886623_152203641802_9563caab7cd6].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_6640239343_131872598378_c841c9f5f91e.jpg",
+      "bytes": 91450,
+      "sha256": "b3f8baec2efbf1c5c6d0364826f99241de4ac1b63396c41408ee1889379ddd96",
+      "preview_sha256": "1c9db59aad483f63153318a0b193f4bb42c05d1d9916d9f0fbd434866f897c92",
+      "thumb_sha256": "0f734a389759c552352aefd6e93aeaf805e3e84e1d1a5df217540af4f17cf44c",
+      "original_sha256": "b3f8baec2efbf1c5c6d0364826f99241de4ac1b63396c41408ee1889379ddd96",
+      "width": 355,
+      "height": 344,
+      "preview_bytes": 14194,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/绯玛丽叉腰闭眼，得意地笑了 [cn21_tbfloor_6640239343_131872598378_c841c9f5f91e].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_8127011140_146050049268_1fd55bee823b.jpg",
+      "bytes": 239409,
+      "sha256": "d7143f2e0bca2646171e669d6e689b2b9439ab2696f598b036589427a0f29212",
+      "preview_sha256": "3607139f80fdd45d775ce693df1416de83a1f9ea26878683a2ca16529dcc5318",
+      "thumb_sha256": "09488aae0541ed45417c272c550dc4567257e18196a3e99afc8960b29043200f",
+      "original_sha256": "d7143f2e0bca2646171e669d6e689b2b9439ab2696f598b036589427a0f29212",
+      "width": 720,
+      "height": 449,
+      "preview_bytes": 84110,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/日菜在大草地上张开双手：「草 Grass」 [cn21_tbfloor_8127011140_146050049268_1fd55bee823b].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9769886623_152202753441_9ba9d0df4c4f.jpg",
+      "bytes": 638393,
+      "sha256": "0e99ca2ab8caab410eaea568c30517785368e72f51a1daab881b21d0054c13c6",
+      "preview_sha256": "ebe945446e6547348d316f2175630e10b64ba465299ac8c81aae468d80a8d465",
+      "thumb_sha256": "bd5aa56ace46c3efdfef1367ba065e440f145a3280d4ecb4abe56d4d8b1db772",
+      "original_sha256": "0e99ca2ab8caab410eaea568c30517785368e72f51a1daab881b21d0054c13c6",
+      "width": 1041,
+      "height": 1000,
+      "preview_bytes": 105946,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/友希那从树上探出身子：「握握手」 [cn21_tbfloor_9769886623_152202753441_9ba9d0df4c4f].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9769886623_152206916142_81670d3898e5.jpg",
+      "bytes": 62000,
+      "sha256": "1a8cedd404131b083383a53cdb1519fdb6c78729227263aec4dfdcf059342e18",
+      "preview_sha256": "fbbe3079ac2ad6aca9fcb7e54acc62ac886571e08d7afc7ea0a64d59336f3d56",
+      "thumb_sha256": "4fd539520029e482001c781d498c40d91fc765ec1846532d265679bd6994c1ca",
+      "original_sha256": "1a8cedd404131b083383a53cdb1519fdb6c78729227263aec4dfdcf059342e18",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 40608,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/灰猫友希那垂着两只爪子等你 [cn21_tbfloor_9769886623_152206916142_81670d3898e5].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9769886623_152206916142_9ffe72997722.jpg",
+      "bytes": 63983,
+      "sha256": "55a69831592ebc9675af10744f5be50592d6b6108b436f2e250941efcb88c737",
+      "preview_sha256": "04d7ea7b010a27db599c3586f102196c344ae908604d8f8cd8c24298affc90ef",
+      "thumb_sha256": "1d7319e767dfbf59bea7aca1cf97953a3c6eae228a505966c4dc7e72f7bef094",
+      "original_sha256": "55a69831592ebc9675af10744f5be50592d6b6108b436f2e250941efcb88c737",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 45298,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/纱夜猫歪着头，悄悄露出笑容 [cn21_tbfloor_9769886623_152206916142_9ffe72997722].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_9769886623_152203092983_49332dbf2db4.jpg",
+      "bytes": 430751,
+      "sha256": "cffbabc81ae3c7556545f33690abbdd0e4daacd1403a68f3da21f1d670c186fc",
+      "preview_sha256": "f5131fa9a93af872d46bcca57d899811999b5ac38334b542bb3819e5622c208d",
+      "thumb_sha256": "890b0ac513da298585f494f2091db0ec8b58d64b738796bdb47ad9071efcdc77",
+      "original_sha256": "cffbabc81ae3c7556545f33690abbdd0e4daacd1403a68f3da21f1d670c186fc",
+      "width": 960,
+      "height": 868,
+      "preview_bytes": 65276,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/香澄举起双手大喊：「我喜欢你」 [cn21_tbfloor_9769886623_152203092983_49332dbf2db4].jpg"
+      }
+    },
+    {
+      "file": "cn21_tbfloor_10238293636_152892120702_f7b34ae35aac.jpg",
+      "bytes": 326346,
+      "sha256": "08a06628ba49e2464bcad4a5f6d213a65fbb365b638486a5206c748206b8649e",
+      "preview_sha256": "60fdc173685d4797a1b6cdbec943bcf559991fc35e5f554a09c8aa895260ba2a",
+      "thumb_sha256": "99ce7a310dc1598a6984569f893403e40d012308943f2ded0776ef025fbf274d",
+      "original_sha256": "08a06628ba49e2464bcad4a5f6d213a65fbb365b638486a5206c748206b8649e",
+      "width": 1000,
+      "height": 1000,
+      "preview_bytes": 97958,
+      "frames": 1,
+      "archive": {
+        "pack": "bandori-cn-20261121-171.zip",
+        "member": "原图/真白捂着嘴，悄悄眨了下眼睛 [cn21_tbfloor_10238293636_152892120702_f7b34ae35aac].jpg"
+      }
+    }
+  ]
+}
